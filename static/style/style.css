@@ -234,7 +234,8 @@ a {
   color: var(--tertiary-color);
 }
 
-button {
+button,
+#CTA {
   font-family: var(--button-font);
   cursor: pointer;
   border: none;
