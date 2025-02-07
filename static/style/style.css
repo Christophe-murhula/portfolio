@@ -89,6 +89,7 @@ header .btn-and-social__btn {
 }
 header .btn-and-social__btn span {
   font-size: var(--xlarge-spacing);
+  color: var(--secondary-color);
 }
 header .btn-and-social__btn span.bar-2 {
   font-size: 2.8rem;
