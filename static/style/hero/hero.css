@@ -27,6 +27,7 @@
   background-color: var(--white-color);
   border-radius: 0 0 var(--xxlarge-spacing) var(--xxlarge-spacing);
   overflow: hidden;
+  box-shadow: 7px 7px 12px rgba(0, 0, 0, 0.1), -7px -7px 12px rgba(255, 255, 255, 0.9);
 }
 .hero__img img {
   width: 100%;
