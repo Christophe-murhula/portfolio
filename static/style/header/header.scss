@@ -21,10 +21,20 @@ header {
     height: 100%;
     background-color: var(--background-color);
     opacity: 0.9;
-    backdrop-filter: blur(20px);
+    backdrop-filter: blur(10px);
     z-index: -1;
   }
 
+  // menu container
+  & .menu {
+    // roll up the menu
+    transform-origin: top;
+    transform: scaleY(0);
+    height: 0; // gotta set height to 1 when open
+    overflow: hidden;
+  }
+
+  // menu list
   & .menu ul {
     list-style-type: none;
     display: flex;
@@ -41,6 +51,7 @@ header {
   & .btn-and-social {
     display: flex;
     justify-content: space-between;
+    align-items: center;
 
     // mobile menu button
     &__btn {
