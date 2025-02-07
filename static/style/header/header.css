@@ -47,6 +47,7 @@ header .menu ul li {
 header .btn-and-social {
   display: flex;
   justify-content: space-between;
+  align-items: center;
 }
 header .btn-and-social__btn {
   display: flex;
