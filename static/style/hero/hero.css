@@ -15,6 +15,13 @@
   --large-spacing: 2rem;
   --xlarge-spacing: 3rem;
   --xxlarge-spacing: 4rem;
+  --p-font-size: 1rem;
+  --h1-font-size: 2.2rem;
+  --h2-font-size: 2rem;
+  --h3-font-size: 1.75rem;
+  --quote-font-size: 1.5rem;
+  --button-font-size: 1.25rem;
+  --small-font-size: 0.875rem;
 }
 
 .hero__img {
@@ -40,4 +47,6 @@
 }
 .hero__content h1 {
   margin-bottom: var(--medium-spacing);
+  line-height: 110%;
+  font-size: var(--h1-font-size);
 }/*# sourceMappingURL=hero.css.map */

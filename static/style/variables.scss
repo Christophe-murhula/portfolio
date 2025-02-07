@@ -22,6 +22,15 @@ $spacing: (
   "xlarge": 3rem,
   "xxlarge": 4rem,
 );
+$font-size: (
+  "p": 1rem,
+  "h1": 2.2rem,
+  "h2": 2rem,
+  "h3": 1.75rem,
+  "quote": 1.5rem,
+  "button": 1.25rem,
+  "small": 0.875rem,
+);
 
 :root {
   // light colors
@@ -43,4 +52,12 @@ $spacing: (
   --large-spacing: #{map-get($spacing, "large")};
   --xlarge-spacing: #{map-get($spacing, "xlarge")};
   --xxlarge-spacing: #{map-get($spacing, "xxlarge")};
+  // font size
+  --p-font-size: #{map-get($font-size, "p")};
+  --h1-font-size: #{map-get($font-size, "h1")};
+  --h2-font-size: #{map-get($font-size, "h2")};
+  --h3-font-size: #{map-get($font-size, "h3")};
+  --quote-font-size: #{map-get($font-size, "quote")};
+  --button-font-size: #{map-get($font-size, "button")};
+  --small-font-size: #{map-get($font-size, "small")};
 }
