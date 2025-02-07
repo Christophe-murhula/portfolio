@@ -20,4 +20,13 @@
       object-fit: cover;
     }
   }
+
+  // hero content
+  &__content {
+    width: 55vw;
+
+    h1 {
+      margin-bottom: var(--medium-spacing);
+    }
+  }
 }

@@ -130,6 +130,12 @@ header .btn-and-social__btn span.bar-2 {
   -o-object-fit: cover;
      object-fit: cover;
 }
+.hero__content {
+  width: 55vw;
+}
+.hero__content h1 {
+  margin-bottom: var(--medium-spacing);
+}
 
 :root {
   --primary-color: rgb(54, 31, 219);

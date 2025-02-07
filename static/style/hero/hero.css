@@ -33,4 +33,10 @@
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
+}
+.hero__content {
+  width: 55vw;
+}
+.hero__content h1 {
+  margin-bottom: var(--medium-spacing);
 }/*# sourceMappingURL=hero.css.map */
