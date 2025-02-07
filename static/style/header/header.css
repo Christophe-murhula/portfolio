@@ -29,9 +29,15 @@ header::before {
   height: 100%;
   background-color: var(--background-color);
   opacity: 0.9;
-  -webkit-backdrop-filter: blur(20px);
-          backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
   z-index: -1;
+}
+header .menu {
+  transform-origin: top;
+  transform: scaleY(0);
+  height: 0;
+  overflow: hidden;
 }
 header .menu ul {
   list-style-type: none;
