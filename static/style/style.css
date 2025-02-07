@@ -139,8 +139,8 @@ header .btn-and-social__btn span.bar-2 {
   top: 0;
   right: var(--medium-spacing);
   width: 35vw;
-  height: 100vw;
-  padding-top: 30%;
+  height: 110vw;
+  padding-top: 35%;
   background-color: var(--white-color);
   border-radius: 0 0 var(--xxlarge-spacing) var(--xxlarge-spacing);
   overflow: hidden;
