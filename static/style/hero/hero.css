@@ -18,11 +18,15 @@
 }
 
 .hero__img {
-  position: relative;
+  position: absolute;
   top: 0;
   right: var(--medium-spacing);
   width: 35vw;
   height: 100vw;
+  padding-top: 30%;
+  background-color: var(--white-color);
+  border-radius: 0 0 var(--xxlarge-spacing) var(--xxlarge-spacing);
+  overflow: hidden;
 }
 .hero__img img {
   width: 100%;
