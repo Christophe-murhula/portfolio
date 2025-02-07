@@ -8,6 +8,11 @@
   --title-font: Inter;
   --text-font: Open Sans;
   --button-font: Arsenal;
+  --xsmall-spacing: 0.25rem;
+  --small-spacing: 0.5rem;
+  --medium-spacing: 1rem;
+  --large-spacing: 2rem;
+  --xlarge-spacing: 4rem;
 }
 
 header {
@@ -18,7 +23,7 @@ header {
   height: -moz-fit-content;
   height: fit-content;
   z-index: 100;
-  padding: 1rem 2rem;
+  padding: var(--medium-spacing) var(--large-spacing);
 }
 header::before {
   content: "";
@@ -43,8 +48,8 @@ header .menu ul {
   list-style-type: none;
   display: flex;
   flex-direction: column;
-  gap: 1rem;
-  padding: 0.5rem 0;
+  gap: var(--medium-spacing);
+  padding: var(--small-spacing) 0;
 }
 header .menu ul li {
   font-weight: 500;
@@ -58,13 +63,13 @@ header .btn-and-social {
 header .btn-and-social__btn {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: var(--small-spacing);
   height: -moz-min-content;
   height: min-content;
   align-items: center;
 }
 header .btn-and-social__btn span {
-  font-size: 3rem;
+  font-size: var(--xlarge-spacing);
 }
 header .btn-and-social__btn span.bar-2 {
   font-size: 2.8rem;

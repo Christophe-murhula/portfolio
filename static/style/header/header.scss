@@ -9,7 +9,7 @@ header {
   width: 100%;
   height: fit-content;
   z-index: 100;
-  padding: map-get($spacing, "medium") map-get($spacing, "large");
+  padding: var(--medium-spacing) var(--large-spacing);
 
   // add a pseudo element to create a blur bg effect
   &::before {
@@ -39,8 +39,8 @@ header {
     list-style-type: none;
     display: flex;
     flex-direction: column;
-    gap: map-get($spacing, "medium");
-    padding: map-get($spacing, "small") 0;
+    gap: var(--medium-spacing);
+    padding: var(--small-spacing) 0;
 
     & li {
       font-weight: 500;
@@ -57,12 +57,12 @@ header {
     &__btn {
       display: flex;
       flex-direction: column;
-      gap: map-get($spacing, "small");
+      gap: var(--small-spacing);
       height: min-content;
       align-items: center;
 
       & span {
-        font-size: 3rem;
+        font-size: var(--xlarge-spacing);
 
         &.bar-2 {
           font-size: 2.8rem;
