@@ -29,6 +29,7 @@ $font-size: (
   "h3": 1.75rem,
   "button": 1.25rem,
   "small": 0.875rem,
+  "cta": 1.3rem,
 );
 
 :root {
@@ -58,4 +59,5 @@ $font-size: (
   --h3-font-size: #{map-get($font-size, "h3")};
   --button-font-size: #{map-get($font-size, "button")};
   --small-font-size: #{map-get($font-size, "small")};
+  --cta-font-size: #{map-get($font-size, "cta")};
 }

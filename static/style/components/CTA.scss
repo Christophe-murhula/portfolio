@@ -5,5 +5,10 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--primary-color);
+  background-color: var(--black-color) !important;
+  color: var(--white-color);
+  padding: var(--small-spacing) var(--medium-spacing);
+  width: fit-content;
+  font-size: var(--cta-font-size);
+  font-weight: bold;
 }

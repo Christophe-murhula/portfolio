@@ -21,11 +21,18 @@
   --h3-font-size: 1.75rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
+  --cta-font-size: 1.4rem;
 }
 
 #CTA {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--primary-color);
+  background-color: var(--black-color) !important;
+  color: var(--white-color);
+  padding: var(--small-spacing) var(--medium-spacing);
+  width: -moz-fit-content;
+  width: fit-content;
+  font-size: var(--cta-font-size);
+  font-weight: bold;
 }/*# sourceMappingURL=CTA.css.map */
