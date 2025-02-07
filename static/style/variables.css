@@ -8,4 +8,9 @@
   --title-font: Inter;
   --text-font: Open Sans;
   --button-font: Arsenal;
+  --xsmall-spacing: 0.25rem;
+  --small-spacing: 0.5rem;
+  --medium-spacing: 1rem;
+  --large-spacing: 2rem;
+  --xlarge-spacing: 4rem;
 }/*# sourceMappingURL=variables.css.map */

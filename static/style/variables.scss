@@ -33,4 +33,10 @@ $spacing: (
   --title-font: #{map-get($fonts, "title")};
   --text-font: #{map-get($fonts, "text")};
   --button-font: #{map-get($fonts, "button")};
+  // spacing
+  --xsmall-spacing: #{map-get($spacing, "xsmall")};
+  --small-spacing: #{map-get($spacing, "small")};
+  --medium-spacing: #{map-get($spacing, "medium")};
+  --large-spacing: #{map-get($spacing, "large")};
+  --xlarge-spacing: #{map-get($spacing, "xlarge")};
 }
