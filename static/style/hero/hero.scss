@@ -1,0 +1,19 @@
+// import variables.scss
+@import "../variables.scss";
+
+.hero {
+  // hero image
+  &__img {
+    position: relative;
+    top: 0;
+    right: var(--medium-spacing); // same as main margin
+    width: 35vw;
+    height: 100vw;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
