@@ -142,6 +142,10 @@ body {
   margin-top: calc(var(--xxlarge-spacing) * 2);
 }
 
+main {
+  margin: 0 var(--medium-spacing);
+}
+
 a {
   text-decoration: none;
   color: var(--tertiary-color);

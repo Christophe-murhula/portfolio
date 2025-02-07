@@ -19,6 +19,10 @@ body {
 .container {
   margin-top: calc(var(--xxlarge-spacing) * 2);
 }
+// add margin to the whole main section
+main {
+  margin: 0 var(--medium-spacing);
+}
 
 a {
   text-decoration: none;
