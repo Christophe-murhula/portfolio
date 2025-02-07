@@ -75,6 +75,27 @@ header .btn-and-social__btn span.bar-2 {
   font-size: 2.8rem;
 }
 
+:root {
+  --primary-color: #361fdb;
+  --secondary-color: #464646;
+  --tertiary-color: #646464;
+  --background-color: #ffffff;
+  --white-color: #ffffff;
+  --black-color: #000000;
+  --title-font: Inter;
+  --text-font: Open Sans;
+  --button-font: Arsenal;
+}
+
+.social {
+  list-style-type: none;
+  display: flex;
+  gap: 0.5rem;
+}
+.social .fa-brands {
+  font-size: 1.5rem;
+}
+
 * {
   margin: 0;
   padding: 0;

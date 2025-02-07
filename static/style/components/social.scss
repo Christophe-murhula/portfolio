@@ -1,0 +1,13 @@
+// import variables.scss
+@import "../variables.scss";
+
+// social styles
+.social {
+  list-style-type: none;
+  display: flex;
+  gap: map-get($spacing, "small");
+
+  & .fa-brands {
+    font-size: 1.5rem;
+  }
+}
