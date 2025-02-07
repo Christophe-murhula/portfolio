@@ -29,9 +29,17 @@
     width: 55vw;
 
     h1 {
-      margin-bottom: var(--medium-spacing);
+      margin-bottom: var(--xlarge-spacing);
       line-height: 110%;
       font-size: var(--h1-font-size);
+    }
+
+    &__subcontent {
+      &--quote {
+        font-size: var(--small-font-size);
+        border-left: 2px solid var(--primary-color);
+        padding: 0 var(--small-spacing);
+      }
     }
   }
 }

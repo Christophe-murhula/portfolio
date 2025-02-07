@@ -19,7 +19,6 @@
   --h1-font-size: 2.2rem;
   --h2-font-size: 2rem;
   --h3-font-size: 1.75rem;
-  --quote-font-size: 1.5rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
 }
@@ -45,7 +44,6 @@
   --h1-font-size: 2.2rem;
   --h2-font-size: 2rem;
   --h3-font-size: 1.75rem;
-  --quote-font-size: 1.5rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
 }
@@ -129,7 +127,6 @@ header .btn-and-social__btn span.bar-2 {
   --h1-font-size: 2.2rem;
   --h2-font-size: 2rem;
   --h3-font-size: 1.75rem;
-  --quote-font-size: 1.5rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
 }
@@ -156,9 +153,14 @@ header .btn-and-social__btn span.bar-2 {
   width: 55vw;
 }
 .hero__content h1 {
-  margin-bottom: var(--medium-spacing);
+  margin-bottom: var(--xlarge-spacing);
   line-height: 110%;
   font-size: var(--h1-font-size);
+}
+.hero__content__subcontent--quote {
+  font-size: var(--small-font-size);
+  border-left: 2px solid var(--primary-color);
+  padding: 0 var(--small-spacing);
 }
 
 :root {
@@ -182,7 +184,6 @@ header .btn-and-social__btn span.bar-2 {
   --h1-font-size: 2.2rem;
   --h2-font-size: 2rem;
   --h3-font-size: 1.75rem;
-  --quote-font-size: 1.5rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
 }
