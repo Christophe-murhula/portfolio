@@ -18,7 +18,7 @@ header {
   height: -moz-fit-content;
   height: fit-content;
   z-index: 100;
-  padding: 0.5rem 1rem;
+  padding: 1rem 2rem;
 }
 header::before {
   content: "";
@@ -43,4 +43,22 @@ header .menu ul {
 header .menu ul li {
   font-weight: 500;
   cursor: pointer;
+}
+header .btn-and-social {
+  display: flex;
+  justify-content: space-between;
+}
+header .btn-and-social__btn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: -moz-min-content;
+  height: min-content;
+  align-items: center;
+}
+header .btn-and-social__btn span {
+  font-size: 3rem;
+}
+header .btn-and-social__btn span.bar-2 {
+  font-size: 2.8rem;
 }/*# sourceMappingURL=header.css.map */
