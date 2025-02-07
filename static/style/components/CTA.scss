@@ -2,6 +2,7 @@
 @import "../variables.scss";
 
 #CTA {
+  position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -11,4 +12,10 @@
   width: fit-content;
   font-size: var(--cta-font-size);
   font-weight: bold;
+  border-radius: 3px;
+
+  & span {
+    position: relative;
+    top: -0.1rem;
+  }
 }

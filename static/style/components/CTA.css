@@ -21,10 +21,11 @@
   --h3-font-size: 1.75rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
-  --cta-font-size: 1.4rem;
+  --cta-font-size: 1.3rem;
 }
 
 #CTA {
+  position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -35,4 +36,9 @@
   width: fit-content;
   font-size: var(--cta-font-size);
   font-weight: bold;
+  border-radius: 3px;
+}
+#CTA span {
+  position: relative;
+  top: -0.1rem;
 }/*# sourceMappingURL=CTA.css.map */
