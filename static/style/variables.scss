@@ -1,9 +1,30 @@
 $light_colors: (
   "primary": #361fdb,
-  "secondary": #464646,
   // normal text color
+  "secondary": #464646,
   "tertiary": #646464,
   "background": #e8e8e8,
   "white": #ffffff,
-  "black": #000000 // important text color,,
+  // important text color
+  "black": #000000,
 );
+
+$fonts: (
+  "title": "Inter",
+  "text": "Open Sans",
+  "button": "Arsenal",
+);
+
+:root {
+  // light colors
+  --primary-color-l: #{map-get($light_colors, "primary")};
+  --secondary-color-l: #{map-get($light_colors, "secondary")};
+  --tertiary-color-l: #{map-get($light_colors, "tertiary")};
+  --background-color-l: #{map-get($light_colors, "background")};
+  --white-color-l: #{map-get($light_colors, "white")};
+  --black-color-l: #{map-get($light_colors, "black")};
+  // fonts
+  --title-font: #{map-get($fonts, "title")};
+  --text-font: #{map-get($fonts, "text")};
+  --button-font: #{map-get($fonts, "button")};
+}

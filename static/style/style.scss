@@ -8,6 +8,31 @@
 }
 
 body {
-  background-color: map-get($light_colors, "background");
-  color: map-get($light_colors, "tertiary");
+  font-family: var(--text-font);
+  background-color: var(--background-color-l);
+  color: var(--secondary-color-l);
+}
+
+a {
+  text-decoration: none;
+  color: var(--tertiary-color-l);
+}
+button {
+  font-family: var(--button-font);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+h1,
+h3 {
+  font-family: var(--title-font);
+  color: var(--primary-color-l);
+}
+h2,
+h4,
+h5,
+h6 {
+  font-family: var(--title-font);
+  color: var(--black-color-l);
 }

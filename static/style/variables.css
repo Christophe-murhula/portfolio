@@ -1,1 +1,11 @@
-/*# sourceMappingURL=variables.css.map */
+:root {
+  --primary-color-l: #361fdb;
+  --secondary-color-l: #464646;
+  --tertiary-color-l: #646464;
+  --background-color-l: #e8e8e8;
+  --white-color-l: #ffffff;
+  --black-color-l: #000000;
+  --title-font: Inter;
+  --text-font: Open Sans;
+  --button-font: Arsenal;
+}/*# sourceMappingURL=variables.css.map */

@@ -1,3 +1,15 @@
+:root {
+  --primary-color-l: #361fdb;
+  --secondary-color-l: #464646;
+  --tertiary-color-l: #646464;
+  --background-color-l: #e8e8e8;
+  --white-color-l: #ffffff;
+  --black-color-l: #000000;
+  --title-font: Inter;
+  --text-font: Open Sans;
+  --button-font: Arsenal;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -5,6 +17,33 @@
 }
 
 body {
-  background-color: #e8e8e8;
-  color: #646464;
+  font-family: var(--text-font);
+  background-color: var(--background-color-l);
+  color: var(--secondary-color-l);
+}
+
+a {
+  text-decoration: none;
+  color: var(--tertiary-color-l);
+}
+
+button {
+  font-family: var(--button-font);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+h1,
+h3 {
+  font-family: var(--title-font);
+  color: var(--primary-color-l);
+}
+
+h2,
+h4,
+h5,
+h6 {
+  font-family: var(--title-font);
+  color: var(--black-color-l);
 }/*# sourceMappingURL=style.css.map */
