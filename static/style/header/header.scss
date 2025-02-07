@@ -11,5 +11,5 @@ header {
   background-color: var(--background-color);
   z-index: 100;
 
-  padding: 0.2rem 1rem;
+  padding: map-get($spacing, "small") map-get($spacing, "medium");
 }

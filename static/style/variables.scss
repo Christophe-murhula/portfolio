@@ -8,11 +8,17 @@ $light_colors: (
   // important text color
   "black": #000000,
 );
-
 $fonts: (
   "title": "Inter",
   "text": "Open Sans",
   "button": "Arsenal",
+);
+$spacing: (
+  "xsmall": 0.25rem,
+  "small": 0.5rem,
+  "medium": 1rem,
+  "large": 2rem,
+  "xlarge": 4rem,
 );
 
 :root {
