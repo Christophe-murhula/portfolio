@@ -1,22 +1,22 @@
 :root {
-  --primary-color-l: #361fdb;
-  --secondary-color-l: #464646;
-  --tertiary-color-l: #646464;
-  --background-color-l: #e8e8e8;
-  --white-color-l: #ffffff;
-  --black-color-l: #000000;
+  --primary-color: #361fdb;
+  --secondary-color: #464646;
+  --tertiary-color: #646464;
+  --background-color: #ffffff;
+  --white-color: #ffffff;
+  --black-color: #000000;
   --title-font: Inter;
   --text-font: Open Sans;
   --button-font: Arsenal;
 }
 
 :root {
-  --primary-color-l: #361fdb;
-  --secondary-color-l: #464646;
-  --tertiary-color-l: #646464;
-  --background-color-l: #e8e8e8;
-  --white-color-l: #ffffff;
-  --black-color-l: #000000;
+  --primary-color: #361fdb;
+  --secondary-color: #464646;
+  --tertiary-color: #646464;
+  --background-color: #ffffff;
+  --white-color: #ffffff;
+  --black-color: #000000;
   --title-font: Inter;
   --text-font: Open Sans;
   --button-font: Arsenal;
@@ -27,6 +27,9 @@ header {
   top: 0;
   left: 0;
   width: 100%;
+  height: -moz-fit-content;
+  height: fit-content;
+  background-color: var(--background-color);
   z-index: 100;
   padding: 0.2rem 1rem;
 }
@@ -39,13 +42,13 @@ header {
 
 body {
   font-family: var(--text-font);
-  background-color: var(--background-color-l);
-  color: var(--secondary-color-l);
+  background-color: var(--background-color);
+  color: var(--secondary-color);
 }
 
 a {
   text-decoration: none;
-  color: var(--tertiary-color-l);
+  color: var(--tertiary-color);
 }
 
 button {
@@ -58,7 +61,7 @@ button {
 h1,
 h3 {
   font-family: var(--title-font);
-  color: var(--primary-color-l);
+  color: var(--primary-color);
 }
 
 h2,
@@ -66,5 +69,5 @@ h4,
 h5,
 h6 {
   font-family: var(--title-font);
-  color: var(--black-color-l);
+  color: var(--black-color);
 }/*# sourceMappingURL=style.css.map */

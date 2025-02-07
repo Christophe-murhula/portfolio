@@ -3,7 +3,7 @@ $light_colors: (
   // normal text color
   "secondary": #464646,
   "tertiary": #646464,
-  "background": #e8e8e8,
+  "background": #ffffff,
   "white": #ffffff,
   // important text color
   "black": #000000,
@@ -17,12 +17,12 @@ $fonts: (
 
 :root {
   // light colors
-  --primary-color-l: #{map-get($light_colors, "primary")};
-  --secondary-color-l: #{map-get($light_colors, "secondary")};
-  --tertiary-color-l: #{map-get($light_colors, "tertiary")};
-  --background-color-l: #{map-get($light_colors, "background")};
-  --white-color-l: #{map-get($light_colors, "white")};
-  --black-color-l: #{map-get($light_colors, "black")};
+  --primary-color: #{map-get($light_colors, "primary")};
+  --secondary-color: #{map-get($light_colors, "secondary")};
+  --tertiary-color: #{map-get($light_colors, "tertiary")};
+  --background-color: #{map-get($light_colors, "background")};
+  --white-color: #{map-get($light_colors, "white")};
+  --black-color: #{map-get($light_colors, "black")};
   // fonts
   --title-font: #{map-get($fonts, "title")};
   --text-font: #{map-get($fonts, "text")};
