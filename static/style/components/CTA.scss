@@ -1,0 +1,9 @@
+// import variables.scss
+@import "../variables.scss";
+
+#CTA {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--primary-color);
+}
