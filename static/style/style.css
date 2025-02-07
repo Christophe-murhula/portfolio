@@ -93,4 +93,8 @@ h5,
 h6 {
   font-family: var(--title-font);
   color: var(--black-color);
+}
+
+.material-symbols-rounded {
+  line-height: 0 !important;
 }/*# sourceMappingURL=style.css.map */
