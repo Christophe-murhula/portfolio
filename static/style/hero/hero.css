@@ -43,6 +43,8 @@
      object-fit: cover;
 }
 .hero__content {
+  display: flex;
+  flex-direction: column;
   width: 55vw;
 }
 .hero__content h1 {
@@ -60,4 +62,8 @@
   padding: 0 var(--medium-spacing);
   text-align: right;
   font-weight: 500;
+  margin-bottom: var(--medium-spacing);
+}
+.hero__content--cta {
+  align-self: center;
 }/*# sourceMappingURL=hero.css.map */

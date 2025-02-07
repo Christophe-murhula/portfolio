@@ -26,6 +26,8 @@
 
   // hero content
   &__content {
+    display: flex;
+    flex-direction: column;
     width: 55vw;
 
     h1 {
@@ -45,7 +47,12 @@
         padding: 0 var(--medium-spacing);
         text-align: right;
         font-weight: 500;
+        margin-bottom: var(--medium-spacing);
       }
+    }
+
+    &--cta {
+      align-self: center;
     }
   }
 }
