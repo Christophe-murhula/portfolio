@@ -1,9 +1,10 @@
 $light_colors: (
-  "primary": #361fdb,
+  "primary": rgb(54, 31, 219),
   // normal text color
   "secondary": #464646,
   "tertiary": #646464,
-  "background": #ffffff,
+  "background": rgba(54, 31, 219, 0.1),
+  "secondary-bg": #dad5f7,
   "white": #ffffff,
   // important text color
   "black": #000000,
@@ -28,6 +29,7 @@ $spacing: (
   --secondary-color: #{map-get($light_colors, "secondary")};
   --tertiary-color: #{map-get($light_colors, "tertiary")};
   --background-color: #{map-get($light_colors, "background")};
+  --secondary-bg-color: #{map-get($light_colors, "secondary-bg")};
   --white-color: #{map-get($light_colors, "white")};
   --black-color: #{map-get($light_colors, "black")};
   // fonts

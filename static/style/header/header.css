@@ -1,8 +1,9 @@
 :root {
-  --primary-color: #361fdb;
+  --primary-color: rgb(54, 31, 219);
   --secondary-color: #464646;
   --tertiary-color: #646464;
-  --background-color: #ffffff;
+  --background-color: rgba(54, 31, 219, 0.1);
+  --secondary-bg-color: #dad5f7;
   --white-color: #ffffff;
   --black-color: #000000;
   --title-font: Inter;
@@ -33,10 +34,7 @@ header::before {
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: var(--background-color);
-  opacity: 0.9;
-  -webkit-backdrop-filter: blur(10px);
-          backdrop-filter: blur(10px);
+  background-color: var(--secondary-color);
   z-index: -1;
 }
 header .menu {
