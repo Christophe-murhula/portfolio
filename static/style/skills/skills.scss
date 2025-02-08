@@ -18,5 +18,13 @@
       margin-right: var(--small-spacing);
       border-radius: 2px;
     }
+
+    $icon_codes: ("\e86f", "\e243", "\ead3", "\e3ae");
+    @for $i from 1 through length($icon_codes) {
+      & h3:nth-child(#{$i})::before {
+        content: "#{nth($icon_codes, $i)}";
+        font-family: "Material Symbols Rounded";
+      }
+    }
   }
 }
