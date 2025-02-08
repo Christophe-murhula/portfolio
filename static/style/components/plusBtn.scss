@@ -1,0 +1,11 @@
+// "+" buttons used in the works sub-sections
+// import variables.scss
+@import "../variables.scss";
+
+.plusBtn {
+  padding: var(--small-spacing);
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border-radius: 50%;
+  cursor: pointer;
+}
