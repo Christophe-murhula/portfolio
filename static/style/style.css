@@ -244,13 +244,14 @@ header .btn-and-social__btn span.bar-2 {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--black-color) !important;
+  background: linear-gradient(90deg, var(--black-color), var(--secondary-color));
   color: var(--white-color);
   padding: var(--small-spacing) var(--medium-spacing);
   width: -moz-fit-content;
   width: fit-content;
   font-size: var(--cta-font-size);
   font-weight: bold;
+  border: 1px solid var(--black-color) !important;
   border-radius: 3px;
 }
 #CTA span {
