@@ -327,8 +327,7 @@ main section:not(.hero) div.pseudo-title {
   background-color: var(--background-color);
 }
 main section:not(.hero) div.pseudo-title span {
+  color: var(--primary-color);
   display: inline-block;
-}
-main section:not(.hero) div.pseudo-title :first-of-type {
   transform: scaleY(-2.1);
 }/*# sourceMappingURL=style.css.map */
