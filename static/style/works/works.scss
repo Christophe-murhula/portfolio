@@ -41,6 +41,10 @@
 
       &--link {
         list-style-type: none;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
       }
     }
   }
