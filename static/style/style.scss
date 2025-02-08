@@ -92,3 +92,8 @@ main section:not(.hero) div.pseudo-title {
     transform: scaleY(-2.1);
   }
 }
+
+strong {
+  color: var(--black-color);
+  font-weight: 600;
+}
