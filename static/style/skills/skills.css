@@ -32,4 +32,10 @@
 .skills__titles {
   display: flex;
   flex-direction: row;
+}
+.skills__titles h3 {
+  background-color: var(--white-color);
+  padding: calc(var(--xsmall-spacing) / 2) var(--small-spacing);
+  margin-right: var(--small-spacing);
+  border-radius: 2px;
 }/*# sourceMappingURL=skills.css.map */
