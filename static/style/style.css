@@ -209,6 +209,7 @@ header .btn-and-social__btn span.bar-2 {
 .works__container {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto;
   gap: var(--small-spacing);
 }
 .works__container__work {
@@ -225,6 +226,12 @@ header .btn-and-social__btn span.bar-2 {
   border-radius: var(--xsmall-spacing) var(--xsmall-spacing) 0 0;
   -o-object-fit: cover;
      object-fit: cover;
+}
+.works__container__work--title {
+  margin: var(--small-spacing) 0;
+}
+.works__container__work--description {
+  margin-bottom: var(--small-spacing);
 }
 .works__container__work--plus-button {
   position: absolute;

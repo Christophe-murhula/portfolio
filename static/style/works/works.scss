@@ -5,6 +5,7 @@
   &__container {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
     gap: var(--small-spacing);
 
     &__work {
@@ -20,6 +21,14 @@
         width: 100%;
         border-radius: var(--xsmall-spacing) var(--xsmall-spacing) 0 0;
         object-fit: cover;
+      }
+
+      &--title {
+        margin: var(--small-spacing) 0;
+      }
+
+      &--description {
+        margin-bottom: var(--small-spacing);
       }
 
       &--plus-button {
