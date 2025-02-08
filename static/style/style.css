@@ -282,22 +282,34 @@ header .btn-and-social__btn span.bar-2 {
   padding: calc(var(--xsmall-spacing) / 2) var(--small-spacing);
   margin-right: var(--small-spacing);
   border-radius: 2px;
+  height: -moz-min-content;
+  height: min-content;
+  display: flex;
+  align-items: center;
 }
 .skills__titles h3:nth-child(1)::before {
   content: "\e86f";
   font-family: "Material Symbols Rounded";
+  position: relative;
+  left: -0.1rem;
 }
 .skills__titles h3:nth-child(2)::before {
   content: "\e243";
   font-family: "Material Symbols Rounded";
+  position: relative;
+  left: -0.1rem;
 }
 .skills__titles h3:nth-child(3)::before {
   content: "\ead3";
   font-family: "Material Symbols Rounded";
+  position: relative;
+  left: -0.1rem;
 }
 .skills__titles h3:nth-child(4)::before {
   content: "\e3ae";
   font-family: "Material Symbols Rounded";
+  position: relative;
+  left: -0.1rem;
 }
 
 :root {
