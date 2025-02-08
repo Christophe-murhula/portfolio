@@ -28,7 +28,7 @@ main {
 }
 main section:not(.hero) {
   position: relative;
-  padding: var(--xlarge-spacing) 0;
+  padding: calc(var(--xxlarge-spacing) + var(--medium-spacing)) 0;
 }
 
 a {
@@ -66,7 +66,9 @@ h6,
 // sections h2 pseudo-titles
 main section:not(.hero) div.pseudo-title {
   position: absolute;
-  top: var(--xlarge-spacing); // same as sections padding
+  top: calc(
+    var(--xxlarge-spacing) + var(--medium-spacing)
+  ); // same as sections padding
   font-size: 1.5rem;
   font-weight: 700;
   background-color: var(--background-color);
