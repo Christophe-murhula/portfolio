@@ -37,6 +37,7 @@
   border-radius: var(--small-spacing);
   padding: var(--small-spacing);
   font-size: calc(var(--small-font-size) - 0.05rem);
+  gap: var(--small-spacing);
 }
 .works__container__work--img {
   width: 100%;
@@ -44,16 +45,10 @@
   -o-object-fit: cover;
      object-fit: cover;
 }
-.works__container__work--title {
-  margin: var(--small-spacing) 0;
-}
-.works__container__work--description {
-  margin-bottom: var(--small-spacing);
-}
 .works__container__work--plus-button {
   position: absolute;
-  bottom: var(--xsmall-spacing);
-  right: var(--xsmall-spacing);
+  bottom: var(--small-spacing);
+  right: calc(var(--small-spacing) + var(--xsmall-spacing));
 }
 .works__container__work--link {
   list-style-type: none;

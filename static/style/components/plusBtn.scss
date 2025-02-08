@@ -3,10 +3,13 @@
 @import "../variables.scss";
 
 .plusBtn {
-  background-color: var(--primary-color);
-  color: var(--white-color);
+  color: var(--primary-color);
   border-radius: 50%;
   cursor: pointer;
   width: 1.5rem;
   height: 1.5rem;
+
+  span {
+    font-size: var(--large-spacing);
+  }
 }

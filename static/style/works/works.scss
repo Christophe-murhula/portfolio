@@ -16,6 +16,7 @@
       border-radius: var(--small-spacing);
       padding: var(--small-spacing);
       font-size: calc(var(--small-font-size) - 0.05rem);
+      gap: var(--small-spacing);
 
       &--img {
         width: 100%;
@@ -23,18 +24,18 @@
         object-fit: cover;
       }
 
-      &--title {
-        margin: var(--small-spacing) 0;
-      }
+      //   &--title {
+      //     margin: var(--small-spacing) 0;
+      //   }
 
-      &--description {
-        margin-bottom: var(--small-spacing);
-      }
+      //   &--description {
+      //     margin-bottom: var(--small-spacing);
+      //   }
 
       &--plus-button {
         position: absolute;
-        bottom: var(--xsmall-spacing);
-        right: var(--xsmall-spacing);
+        bottom: var(--small-spacing);
+        right: calc(var(--small-spacing) + var(--xsmall-spacing));
       }
 
       &--link {
