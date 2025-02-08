@@ -1,0 +1,15 @@
+// import variables.scss
+@import "../variables.scss";
+
+.skills {
+  position: relative;
+
+  &__container {
+    position: relative;
+  }
+
+  &__titles {
+    display: flex;
+    flex-direction: row;
+  }
+}
