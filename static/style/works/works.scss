@@ -12,6 +12,7 @@
       display: flex;
       flex-direction: column;
       background-color: var(--white-color);
+      border-radius: var(--small-spacing);
 
       &--plus-button {
         position: absolute;

@@ -216,6 +216,7 @@ header .btn-and-social__btn span.bar-2 {
   display: flex;
   flex-direction: column;
   background-color: var(--white-color);
+  border-radius: var(--small-spacing);
 }
 .works__container__work--plus-button {
   position: absolute;
