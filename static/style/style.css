@@ -282,6 +282,7 @@ main {
 }
 
 main section:not(.hero) {
+  position: relative;
   padding: var(--xlarge-spacing) 0;
 }
 
@@ -308,11 +309,26 @@ h3 {
 h2,
 h4,
 h5,
-h6 {
+h6,
+.pseudo-title {
   font-family: var(--title-font);
   color: var(--black-color);
 }
 
 .material-symbols-rounded {
   line-height: 0 !important;
+}
+
+main section:not(.hero) div.pseudo-title {
+  position: absolute;
+  top: var(--xlarge-spacing);
+  font-size: 1.5rem;
+  font-weight: 700;
+  background-color: var(--background-color);
+}
+main section:not(.hero) div.pseudo-title span {
+  display: inline-block;
+}
+main section:not(.hero) div.pseudo-title :first-of-type {
+  transform: scaleY(-2.1);
 }/*# sourceMappingURL=style.css.map */

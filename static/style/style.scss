@@ -27,6 +27,7 @@ main {
   margin: 0 var(--medium-spacing);
 }
 main section:not(.hero) {
+  position: relative;
   padding: var(--xlarge-spacing) 0;
 }
 
@@ -51,7 +52,8 @@ h3 {
 h2,
 h4,
 h5,
-h6 {
+h6,
+.pseudo-title {
   font-family: var(--title-font);
   color: var(--black-color);
 }
@@ -59,4 +61,20 @@ h6 {
 // google icons
 .material-symbols-rounded {
   line-height: 0 !important;
+}
+
+// sections h2 pseudo-titles
+main section:not(.hero) div.pseudo-title {
+  position: absolute;
+  top: var(--xlarge-spacing); // same as sections padding
+  font-size: 1.5rem;
+  font-weight: 700;
+  background-color: var(--background-color);
+
+  span {
+    display: inline-block;
+  }
+  & :first-of-type {
+    transform: scaleY(-2.1);
+  }
 }
