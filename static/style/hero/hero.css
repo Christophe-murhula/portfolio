@@ -2,8 +2,7 @@
   --primary-color: rgb(54, 31, 219);
   --secondary-color: #464646;
   --tertiary-color: #646464;
-  --background-color: rgba(54, 31, 219, 0.1);
-  --secondary-bg-color: #dad5f7;
+  --background-color: #eae8fb;
   --white-color: #ffffff;
   --black-color: #000000;
   --title-font: Inter;
@@ -60,7 +59,7 @@
   margin-bottom: var(--xsmall-spacing);
 }
 .hero__content__subcontent--quote-author {
-  padding: 0 var(--medium-spacing);
+  padding: 0 var(--large-spacing);
   text-align: right;
   font-weight: 500;
   margin-bottom: var(--medium-spacing);
