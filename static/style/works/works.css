@@ -1,0 +1,33 @@
+:root {
+  --primary-color: rgb(54, 31, 219);
+  --secondary-color: #464646;
+  --tertiary-color: #646464;
+  --background-color: #eae8fb;
+  --white-color: #ffffff;
+  --black-color: #000000;
+  --title-font: Inter;
+  --text-font: Open Sans;
+  --button-font: Arsenal;
+  --xsmall-spacing: 0.25rem;
+  --small-spacing: 0.5rem;
+  --medium-spacing: 1rem;
+  --large-spacing: 2rem;
+  --xlarge-spacing: 3rem;
+  --xxlarge-spacing: 4rem;
+  --p-font-size: 1rem;
+  --h1-font-size: 2.2rem;
+  --h2-font-size: 2rem;
+  --h3-font-size: 1.75rem;
+  --button-font-size: 1.25rem;
+  --small-font-size: 0.875rem;
+  --cta-font-size: 1.3rem;
+}
+
+.works {
+  position: relative;
+}
+.works__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--small-spacing);
+}/*# sourceMappingURL=works.css.map */

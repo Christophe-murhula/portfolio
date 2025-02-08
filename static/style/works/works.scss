@@ -1,0 +1,12 @@
+// import variables.scss
+@import "../variables.scss";
+
+.works {
+  position: relative;
+
+  &__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--small-spacing);
+  }
+}
