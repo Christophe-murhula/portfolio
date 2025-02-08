@@ -26,6 +26,9 @@ body {
 main {
   margin: 0 var(--medium-spacing);
 }
+main section:not(.hero) {
+  padding: var(--xlarge-spacing) 0;
+}
 
 a {
   text-decoration: none;
