@@ -15,7 +15,10 @@
     overflow: hidden;
     // add shadows
     box-shadow: 7px 7px 12px rgba(0, 0, 0, 0.1),
-      -7px -7px 12px rgba(255, 255, 255, 0.9);
+      -7px -7px 12px rgba(255, 255, 255, 0.9),
+      // inner shadow, 3.5rem is a little bit more than the header height
+      inset 6px 3.5rem 12px rgba(0, 0, 0, 0.1),
+      inset -5px -5px 10px rgba(255, 255, 255, 0.9);
 
     img {
       width: 100%;
