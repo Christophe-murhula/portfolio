@@ -34,6 +34,13 @@
   flex-direction: column;
   background-color: var(--white-color);
   border-radius: var(--small-spacing);
+  padding: var(--small-spacing);
+}
+.works__container__work--img {
+  width: 100%;
+  border-radius: var(--xsmall-spacing) var(--xsmall-spacing) 0 0;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .works__container__work--plus-button {
   position: absolute;

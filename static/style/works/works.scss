@@ -13,6 +13,13 @@
       flex-direction: column;
       background-color: var(--white-color);
       border-radius: var(--small-spacing);
+      padding: var(--small-spacing);
+
+      &--img {
+        width: 100%;
+        border-radius: var(--xsmall-spacing) var(--xsmall-spacing) 0 0;
+        object-fit: cover;
+      }
 
       &--plus-button {
         position: absolute;
