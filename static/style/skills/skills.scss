@@ -28,6 +28,12 @@ $diviser-height: 0.8rem;
       align-items: center;
 
       margin-bottom: $diviser-height;
+      // hide the diviser for non active titles
+      &:not(.active) {
+        & div.skills__div {
+          display: none;
+        }
+      }
     }
 
     $icon_codes: ("\e86f", "\e243", "\ead3", "\e3ae");
