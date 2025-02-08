@@ -90,6 +90,10 @@ header .btn-and-social {
   justify-content: space-between;
   align-items: center;
 }
+header .btn-and-social .header__title {
+  position: relative;
+  font-weight: 500;
+}
 header .btn-and-social__btn {
   display: flex;
   flex-direction: column;
