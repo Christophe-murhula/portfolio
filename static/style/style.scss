@@ -32,6 +32,9 @@ main section:not(.hero) {
   position: relative;
   padding: calc(var(--xxlarge-spacing) + var(--medium-spacing)) 0;
 }
+main section:not(.hero) h2 {
+  margin-bottom: var(--medium-spacing);
+}
 
 a {
   text-decoration: none;
