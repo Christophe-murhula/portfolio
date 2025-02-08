@@ -486,6 +486,9 @@ header .btn-and-social__btn span.bar-2 {
   cursor: pointer;
   width: 1.5rem;
   height: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .plusBtn span {
   font-size: var(--large-spacing);

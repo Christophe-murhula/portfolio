@@ -20,7 +20,7 @@
   --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
-  --cta-font-size: 1.3rem;
+  --cta-font-size: 1.1rem;
 }
 
 .plusBtn {
@@ -29,6 +29,9 @@
   cursor: pointer;
   width: 1.5rem;
   height: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .plusBtn span {
   font-size: var(--large-spacing);
