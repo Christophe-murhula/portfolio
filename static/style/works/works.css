@@ -23,11 +23,16 @@
   --cta-font-size: 1.3rem;
 }
 
-.works {
-  position: relative;
-}
 .works__container {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--small-spacing);
+}
+.works__container__work {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--white-color);
+}
+.works__container__work--link {
+  list-style-type: none;
 }/*# sourceMappingURL=works.css.map */
