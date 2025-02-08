@@ -69,6 +69,7 @@
 }
 .skills__desc {
   background-color: var(--white-color);
+  border-radius: 2px;
 }
 .skills__desc p {
   padding: var(--medium-spacing);
