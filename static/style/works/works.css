@@ -49,7 +49,7 @@
 .works__container__work--plus-button {
   position: absolute;
   bottom: var(--small-spacing);
-  right: calc(var(--small-spacing) + var(--xsmall-spacing));
+  right: var(--small-spacing);
 }
 .works__container__work--link {
   list-style-type: none;
