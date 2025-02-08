@@ -1,6 +1,9 @@
 // import variables.scss
 @import "../variables.scss";
 
+$border-radius: 5px;
+$diviser-height: 0.8rem;
+
 .skills {
   position: relative;
 
@@ -13,15 +16,18 @@
     flex-direction: row;
 
     h3 {
+      position: relative;
       color: var(--black-color) !important;
       background-color: var(--white-color);
       padding: calc(var(--xsmall-spacing) / 2) var(--small-spacing);
       margin-right: var(--small-spacing);
-      border-radius: 2px;
+      border-radius: $border-radius;
       height: min-content;
       // align contents
       display: flex;
       align-items: center;
+
+      margin-bottom: $diviser-height;
     }
 
     $icon_codes: ("\e86f", "\e243", "\ead3", "\e3ae");
@@ -39,13 +45,58 @@
 
   &__desc {
     background-color: var(--white-color);
-    border-radius: 2px;
+    border-radius: $border-radius;
 
     & p {
       padding: var(--medium-spacing);
 
       &:not(.active) {
         display: none;
+      }
+    }
+  }
+
+  // styled division
+  &__div {
+    position: absolute;
+    // positionning
+    bottom: calc(0rem - $diviser-height);
+    left: -50%;
+    transform: translateX(50%);
+    // positionning content
+    display: flex;
+    justify-content: space-between;
+    // styles
+    width: 100%;
+    height: $diviser-height;
+    background-color: var(--white-color);
+
+    // styled span
+    & span {
+      display: inline-block;
+      background-color: var(--background-color);
+      height: 100%;
+      width: 47%;
+
+      &:first-child {
+        display: inline-block;
+        background-color: var(--background-color);
+        height: 100%;
+        width: 47%;
+        // to hide the border on the left
+        transform-origin: right;
+        transform: scaleX(1.1);
+        // border radius on right
+        border-top-right-radius: $border-radius;
+        border-bottom-right-radius: $border-radius;
+      }
+      &:last-child {
+        // to hide the border on the right
+        transform-origin: left;
+        transform: scaleX(1.1);
+        // border radius on left
+        border-top-left-radius: $border-radius;
+        border-bottom-left-radius: $border-radius;
       }
     }
   }
