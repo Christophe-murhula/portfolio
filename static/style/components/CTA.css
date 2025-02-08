@@ -2,8 +2,7 @@
   --primary-color: rgb(54, 31, 219);
   --secondary-color: #464646;
   --tertiary-color: #646464;
-  --background-color: rgba(54, 31, 219, 0.1);
-  --secondary-bg-color: #dad5f7;
+  --background-color: #eae8fb;
   --white-color: #ffffff;
   --black-color: #000000;
   --title-font: Inter;
@@ -38,6 +37,7 @@
   font-weight: bold;
   border: 1px solid var(--black-color) !important;
   border-radius: 3px;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2), -4px -4px 8px rgb(255, 255, 255);
 }
 #CTA span {
   position: relative;
