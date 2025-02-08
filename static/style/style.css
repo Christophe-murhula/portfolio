@@ -20,7 +20,7 @@
   --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
-  --cta-font-size: 1.3rem;
+  --cta-font-size: 1.1rem;
 }
 
 :root {
@@ -45,7 +45,7 @@
   --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
-  --cta-font-size: 1.3rem;
+  --cta-font-size: 1.1rem;
 }
 
 header {
@@ -132,7 +132,7 @@ header .btn-and-social__btn span.bar-2 {
   --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
-  --cta-font-size: 1.3rem;
+  --cta-font-size: 1.1rem;
 }
 
 .hero__img {
@@ -203,7 +203,7 @@ header .btn-and-social__btn span.bar-2 {
   --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
-  --cta-font-size: 1.3rem;
+  --cta-font-size: 1.1rem;
 }
 
 .works__container {
@@ -259,7 +259,7 @@ header .btn-and-social__btn span.bar-2 {
   --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
-  --cta-font-size: 1.3rem;
+  --cta-font-size: 1.1rem;
 }
 
 .social {
@@ -299,7 +299,7 @@ header .btn-and-social__btn span.bar-2 {
   --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
-  --cta-font-size: 1.3rem;
+  --cta-font-size: 1.1rem;
 }
 
 #CTA {
@@ -307,18 +307,18 @@ header .btn-and-social__btn span.bar-2 {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(90deg, var(--black-color), var(--secondary-color));
+  background: linear-gradient(160deg, var(--black-color), var(--secondary-color));
   color: var(--white-color);
-  padding: var(--small-spacing) var(--medium-spacing);
+  padding: var(--medium-spacing) var(--large-spacing);
   width: -moz-fit-content;
   width: fit-content;
-  font-size: var(--cta-font-size);
   font-weight: bold;
   border: 1px solid var(--black-color) !important;
   border-radius: 3px;
-  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2), -4px -4px 8px rgb(255, 255, 255);
+  box-shadow: 8px 8px 24px rgba(54, 31, 219, 0.2), -4px -4px 10px rgb(255, 255, 255);
 }
 #CTA span {
+  font-size: var(--cta-font-size);
   position: relative;
   top: -0.1rem;
 }
@@ -345,7 +345,7 @@ header .btn-and-social__btn span.bar-2 {
   --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
-  --cta-font-size: 1.3rem;
+  --cta-font-size: 1.1rem;
 }
 
 .plusBtn {
