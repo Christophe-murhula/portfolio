@@ -16,8 +16,8 @@
   --xxlarge-spacing: 4rem;
   --p-font-size: 1rem;
   --h1-font-size: 2.2rem;
-  --h2-font-size: 2rem;
-  --h3-font-size: 1.75rem;
+  --h2-font-size: 1.5rem;
+  --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
   --cta-font-size: 1.3rem;
@@ -41,8 +41,8 @@
   --xxlarge-spacing: 4rem;
   --p-font-size: 1rem;
   --h1-font-size: 2.2rem;
-  --h2-font-size: 2rem;
-  --h3-font-size: 1.75rem;
+  --h2-font-size: 1.5rem;
+  --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
   --cta-font-size: 1.3rem;
@@ -128,8 +128,8 @@ header .btn-and-social__btn span.bar-2 {
   --xxlarge-spacing: 4rem;
   --p-font-size: 1rem;
   --h1-font-size: 2.2rem;
-  --h2-font-size: 2rem;
-  --h3-font-size: 1.75rem;
+  --h2-font-size: 1.5rem;
+  --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
   --cta-font-size: 1.3rem;
@@ -199,8 +199,8 @@ header .btn-and-social__btn span.bar-2 {
   --xxlarge-spacing: 4rem;
   --p-font-size: 1rem;
   --h1-font-size: 2.2rem;
-  --h2-font-size: 2rem;
-  --h3-font-size: 1.75rem;
+  --h2-font-size: 1.5rem;
+  --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
   --cta-font-size: 1.3rem;
@@ -218,6 +218,7 @@ header .btn-and-social__btn span.bar-2 {
   background-color: var(--white-color);
   border-radius: var(--small-spacing);
   padding: var(--small-spacing);
+  font-size: calc(var(--small-font-size) - 0.05rem);
 }
 .works__container__work--img {
   width: 100%;
@@ -252,8 +253,8 @@ header .btn-and-social__btn span.bar-2 {
   --xxlarge-spacing: 4rem;
   --p-font-size: 1rem;
   --h1-font-size: 2.2rem;
-  --h2-font-size: 2rem;
-  --h3-font-size: 1.75rem;
+  --h2-font-size: 1.5rem;
+  --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
   --cta-font-size: 1.3rem;
@@ -292,8 +293,8 @@ header .btn-and-social__btn span.bar-2 {
   --xxlarge-spacing: 4rem;
   --p-font-size: 1rem;
   --h1-font-size: 2.2rem;
-  --h2-font-size: 2rem;
-  --h3-font-size: 1.75rem;
+  --h2-font-size: 1.5rem;
+  --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
   --cta-font-size: 1.3rem;
@@ -338,8 +339,8 @@ header .btn-and-social__btn span.bar-2 {
   --xxlarge-spacing: 4rem;
   --p-font-size: 1rem;
   --h1-font-size: 2.2rem;
-  --h2-font-size: 2rem;
-  --h3-font-size: 1.75rem;
+  --h2-font-size: 1.5rem;
+  --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
   --small-font-size: 0.875rem;
   --cta-font-size: 1.3rem;
@@ -406,6 +407,15 @@ h6,
 .pseudo-title {
   font-family: var(--title-font);
   color: var(--black-color);
+}
+
+h2 {
+  font-size: var(--h2-font-size);
+}
+
+h3 {
+  font-size: var(--h3-font-size);
+  font-weight: 500;
 }
 
 .material-symbols-rounded {
