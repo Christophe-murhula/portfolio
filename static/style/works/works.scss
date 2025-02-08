@@ -8,9 +8,16 @@
     gap: var(--small-spacing);
 
     &__work {
+      position: relative;
       display: flex;
       flex-direction: column;
       background-color: var(--white-color);
+
+      &--plus-button {
+        position: absolute;
+        bottom: var(--xsmall-spacing);
+        right: var(--xsmall-spacing);
+      }
 
       &--link {
         list-style-type: none;

@@ -29,9 +29,15 @@
   gap: var(--small-spacing);
 }
 .works__container__work {
+  position: relative;
   display: flex;
   flex-direction: column;
   background-color: var(--white-color);
+}
+.works__container__work--plus-button {
+  position: absolute;
+  bottom: var(--xsmall-spacing);
+  right: var(--xsmall-spacing);
 }
 .works__container__work--link {
   list-style-type: none;
