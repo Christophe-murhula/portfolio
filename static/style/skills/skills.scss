@@ -33,4 +33,16 @@
       }
     }
   }
+
+  &__desc {
+    background-color: var(--white-color);
+
+    & p {
+      padding: var(--medium-spacing);
+
+      &:not(.active) {
+        display: none;
+      }
+    }
+  }
 }

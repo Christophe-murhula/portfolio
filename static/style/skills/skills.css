@@ -66,4 +66,13 @@
   font-family: "Material Symbols Rounded";
   position: relative;
   left: -0.1rem;
+}
+.skills__desc {
+  background-color: var(--white-color);
+}
+.skills__desc p {
+  padding: var(--medium-spacing);
+}
+.skills__desc p:not(.active) {
+  display: none;
 }/*# sourceMappingURL=skills.css.map */

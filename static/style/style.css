@@ -311,6 +311,15 @@ header .btn-and-social__btn span.bar-2 {
   position: relative;
   left: -0.1rem;
 }
+.skills__desc {
+  background-color: var(--white-color);
+}
+.skills__desc p {
+  padding: var(--small-spacing);
+}
+.skills__desc p:not(.active) {
+  display: none;
+}
 
 :root {
   --primary-color: rgb(54, 31, 219);
