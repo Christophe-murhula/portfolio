@@ -520,6 +520,8 @@ header .btn-and-social__btn span.bar-2 {
 
 .contact {
   position: relative;
+  display: flex;
+  flex-direction: column;
   background-color: var(--white-color);
   width: calc(100% + var(--medium-spacing) * 2);
   transform: translateX(calc(-1 * var(--medium-spacing)));
@@ -533,6 +535,7 @@ header .btn-and-social__btn span.bar-2 {
   display: flex;
   flex-direction: column;
   padding: 0 var(--large-spacing);
+  border-right: 1px solid var(--tertiary-color);
 }
 .contact__form label {
   display: block;
@@ -541,10 +544,31 @@ header .btn-and-social__btn span.bar-2 {
   margin-bottom: var(--xsmall-spacing);
   height: calc(var(--medium-spacing) + var(--small-spacing));
   width: 80%;
+  border-radius: 5px;
 }
 .contact__form--message {
   margin-bottom: var(--small-spacing);
   height: calc(var(--medium-spacing) * 4);
+  border-radius: 5px;
+}
+.contact__form--submit {
+  width: -moz-fit-content;
+  width: fit-content;
+  align-self: flex-end;
+  padding: var(--small-spacing) var(--large-spacing);
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  font-size: var(--small-font-size);
+  font-weight: 700;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 15px 30px -6px rgba(54, 31, 219, 0.3);
+}
+.contact span, .contact__social {
+  align-self: flex-end;
+}
+.contact__social {
+  transform: translateX(calc(-1 * var(--large-spacing)));
 }
 
 :root {
