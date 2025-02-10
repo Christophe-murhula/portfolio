@@ -525,10 +525,10 @@ header .btn-and-social__btn span.bar-2 {
   background-color: var(--white-color);
   width: calc(100% + var(--medium-spacing) * 2);
   transform: translateX(calc(-1 * var(--medium-spacing)));
-  padding: var(--large-spacing) var(--medium-spacing) !important;
+  padding: var(--xxlarge-spacing) var(--medium-spacing) !important;
 }
 .contact .pseudo-title {
-  top: var(--large-spacing) !important;
+  top: var(--xxlarge-spacing) !important;
   background-color: var(--white-color) !important;
 }
 .contact__form {
