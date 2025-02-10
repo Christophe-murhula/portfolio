@@ -532,9 +532,14 @@ header .btn-and-social__btn span.bar-2 {
 .contact__form {
   display: flex;
   flex-direction: column;
+  padding: 0 var(--large-spacing);
 }
 .contact__form label {
   display: block;
+}
+.contact__form--name, .contact__form--email {
+  margin-bottom: var(--small-spacing);
+  height: calc(var(--medium-spacing) + var(--small-spacing));
 }
 
 :root {

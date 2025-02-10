@@ -17,9 +17,16 @@
   &__form {
     display: flex;
     flex-direction: column;
+    padding: 0 var(--large-spacing);
 
     label {
       display: block;
+    }
+
+    &--name,
+    &--email {
+      margin-bottom: var(--small-spacing);
+      height: calc(var(--medium-spacing) + var(--small-spacing));
     }
   }
 }
