@@ -529,6 +529,13 @@ header .btn-and-social__btn span.bar-2 {
   top: var(--large-spacing) !important;
   background-color: var(--white-color) !important;
 }
+.contact__form {
+  display: flex;
+  flex-direction: column;
+}
+.contact__form label {
+  display: block;
+}
 
 :root {
   --primary-color: rgb(54, 31, 219);

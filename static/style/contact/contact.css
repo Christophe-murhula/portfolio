@@ -33,4 +33,11 @@
 .contact .pseudo-title {
   top: var(--large-spacing) !important;
   background-color: var(--white-color) !important;
+}
+.contact__form {
+  display: flex;
+  flex-direction: column;
+}
+.contact__form label {
+  display: block;
 }/*# sourceMappingURL=contact.css.map */

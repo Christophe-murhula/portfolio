@@ -13,4 +13,13 @@
     top: var(--large-spacing) !important;
     background-color: var(--white-color) !important;
   }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+
+    label {
+      display: block;
+    }
+  }
 }
