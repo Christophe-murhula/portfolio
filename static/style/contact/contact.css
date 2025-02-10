@@ -29,4 +29,8 @@
   width: calc(100% + var(--medium-spacing) * 2);
   transform: translateX(calc(-1 * var(--medium-spacing)));
   padding: var(--large-spacing) var(--medium-spacing) !important;
+}
+.contact .pseudo-title {
+  top: var(--large-spacing) !important;
+  background-color: var(--white-color) !important;
 }/*# sourceMappingURL=contact.css.map */

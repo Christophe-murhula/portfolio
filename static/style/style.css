@@ -525,6 +525,10 @@ header .btn-and-social__btn span.bar-2 {
   transform: translateX(calc(-1 * var(--medium-spacing)));
   padding: var(--large-spacing) var(--medium-spacing) !important;
 }
+.contact .pseudo-title {
+  top: var(--large-spacing) !important;
+  background-color: var(--white-color) !important;
+}
 
 :root {
   --primary-color: rgb(54, 31, 219);
