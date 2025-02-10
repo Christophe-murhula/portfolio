@@ -42,7 +42,12 @@
 .contact__form label {
   display: block;
 }
-.contact__form--name, .contact__form--email {
-  margin-bottom: var(--small-spacing);
+.contact__form input {
+  margin-bottom: var(--xsmall-spacing);
   height: calc(var(--medium-spacing) + var(--small-spacing));
+  width: 80%;
+}
+.contact__form--message {
+  margin-bottom: var(--small-spacing);
+  height: calc(var(--medium-spacing) * 4);
 }/*# sourceMappingURL=contact.css.map */

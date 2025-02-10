@@ -23,10 +23,14 @@
       display: block;
     }
 
-    &--name,
-    &--email {
-      margin-bottom: var(--small-spacing);
+    input {
+      margin-bottom: var(--xsmall-spacing);
       height: calc(var(--medium-spacing) + var(--small-spacing));
+      width: 80%;
+    }
+    &--message {
+      margin-bottom: var(--small-spacing);
+      height: calc(var(--medium-spacing) * 4);
     }
   }
 }
