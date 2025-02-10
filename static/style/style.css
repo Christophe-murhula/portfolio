@@ -785,4 +785,11 @@ main section:not(.hero) div.pseudo-title span {
 strong {
   color: var(--primary-color);
   font-weight: 600;
+}
+
+footer {
+  padding: var(--small-spacing);
+  text-align: center;
+  background-color: var(--secondary-color);
+  color: var(--tertiary-color);
 }/*# sourceMappingURL=style.css.map */
