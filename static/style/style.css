@@ -408,10 +408,12 @@ header .btn-and-social__btn span.bar-2 {
 .development__container__item {
   position: relative;
   padding: var(--medium-spacing);
-  font-size: var(--small-font-size);
 }
 .development__container__item h3 {
   color: var(--black-color);
+}
+.development__container__item p {
+  line-height: 120%;
 }
 .development__container__item:first-child::before {
   content: "";

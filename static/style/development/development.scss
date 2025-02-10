@@ -16,10 +16,13 @@
     &__item {
       position: relative;
       padding: var(--medium-spacing);
-      font-size: var(--small-font-size);
+      // font-size: var(--small-font-size);
 
       h3 {
         color: var(--black-color);
+      }
+      p {
+        line-height: 120%;
       }
 
       // fisrt item
