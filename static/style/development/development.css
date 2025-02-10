@@ -31,6 +31,8 @@
 }
 .development__container {
   position: relative;
+  display: flex;
+  flex-direction: column;
 }
 .development__container__item {
   position: relative;
@@ -110,4 +112,7 @@
   border-top: 1px solid var(--primary-color);
   border-right: 1px solid var(--primary-color);
   border-top-right-radius: 10px;
+}
+.development__container--cta {
+  align-self: center;
 }/*# sourceMappingURL=development.css.map */

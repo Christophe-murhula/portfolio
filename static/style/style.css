@@ -402,6 +402,8 @@ header .btn-and-social__btn span.bar-2 {
 }
 .development__container {
   position: relative;
+  display: flex;
+  flex-direction: column;
 }
 .development__container__item {
   position: relative;
@@ -481,6 +483,9 @@ header .btn-and-social__btn span.bar-2 {
   border-top: 1px solid var(--primary-color);
   border-right: 1px solid var(--primary-color);
   border-top-right-radius: 10px;
+}
+.development__container--cta {
+  align-self: center;
 }
 
 :root {
