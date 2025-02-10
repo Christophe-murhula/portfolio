@@ -22,7 +22,7 @@ $border-radius: 5px;
     display: flex;
     flex-direction: column;
     padding: 0 var(--large-spacing);
-    border-right: 1px solid var(--tertiary-color);
+    border-right: 1px solid var(--background-color);
 
     label {
       display: block;
