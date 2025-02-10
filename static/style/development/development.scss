@@ -1,0 +1,19 @@
+// import variables.scss
+@import "../variables.scss";
+
+.development {
+  position: relative;
+
+  &__title {
+    margin-bottom: var(--medium-spacing);
+  }
+
+  &__container {
+    position: relative;
+
+    &__item {
+      position: relative;
+      padding: var(--medium-spacing);
+    }
+  }
+}
