@@ -441,6 +441,22 @@ header .btn-and-social__btn span.bar-2 {
   border-top-right-radius: 10px;
   border-bottom-right-radius: 10px;
 }
+.development__container__item.item-3::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(100% - 10px);
+  height: calc(100% - 2px);
+  transform: translateY(1px);
+  background-color: transparent;
+  z-index: -1;
+  border-top: 1px solid var(--primary-color);
+  border-left: 1px solid var(--primary-color);
+  border-bottom: 1px solid var(--primary-color);
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
 
 :root {
   --primary-color: rgb(54, 31, 219);
