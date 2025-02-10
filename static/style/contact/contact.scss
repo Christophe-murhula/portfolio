@@ -1,0 +1,9 @@
+// import variables.scss
+@import "../variables.scss";
+
+.contact {
+  position: relative;
+  background-color: var(--white-color);
+  width: calc(100% + (var(--medium-spacing) * 2));
+  transform: translateX(calc(-1 * var(--medium-spacing)));
+}
