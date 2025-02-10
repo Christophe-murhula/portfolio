@@ -33,11 +33,13 @@ $border-radius: 5px;
       height: calc(var(--medium-spacing) + var(--small-spacing));
       width: 80%;
       border-radius: $border-radius;
+      padding: 0 var(--small-spacing);
     }
     &--message {
       margin-bottom: var(--small-spacing);
       height: calc(var(--medium-spacing) * 4);
       border-radius: $border-radius;
+      padding: var(--xsmall-spacing) var(--small-spacing);
     }
     &--submit {
       width: fit-content;

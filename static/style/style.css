@@ -545,11 +545,13 @@ header .btn-and-social__btn span.bar-2 {
   height: calc(var(--medium-spacing) + var(--small-spacing));
   width: 80%;
   border-radius: 5px;
+  padding: 0 var(--small-spacing);
 }
 .contact__form--message {
   margin-bottom: var(--small-spacing);
   height: calc(var(--medium-spacing) * 4);
   border-radius: 5px;
+  padding: var(--xsmall-spacing) var(--small-spacing);
 }
 .contact__form--submit {
   width: -moz-fit-content;
