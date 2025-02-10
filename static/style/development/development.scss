@@ -14,7 +14,9 @@
     &__item {
       position: relative;
       padding: var(--medium-spacing);
+      font-size: var(--small-font-size);
 
+      // fisrt item
       &:first-child::before {
         content: "";
         position: absolute;
@@ -29,18 +31,12 @@
         border-bottom: 1px solid var(--primary-color);
         border-bottom-left-radius: 10px;
       }
-      &:not(:first-child) {
-        display: flex;
-        flex-direction: column;
-        align-items: end;
-
-        &--detail {
-          display: flex;
-          flex-direction: column;
-
-          h3 {
-            align-self: end;
-          }
+      // middle items
+      &.item-2,
+      &.item-4 {
+        h3,
+        p {
+          text-align: right;
         }
 
         &::before {
@@ -48,7 +44,7 @@
           position: absolute;
           top: 0;
           right: 0;
-          width: 50%;
+          width: calc(100% - 10px);
           height: 100%;
           background-color: transparent;
           z-index: -1;
@@ -60,6 +56,7 @@
           border-bottom-right-radius: 10px;
         }
       }
+      // last item
     }
   }
 }

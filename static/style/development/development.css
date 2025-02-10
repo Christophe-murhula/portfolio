@@ -35,8 +35,7 @@
 .development__container__item {
   position: relative;
   padding: var(--medium-spacing);
-  display: flex;
-  flex-direction: column;
+  font-size: var(--small-font-size);
 }
 .development__container__item:first-child::before {
   content: "";
@@ -51,20 +50,17 @@
   border-bottom: 1px solid var(--primary-color);
   border-bottom-left-radius: 10px;
 }
-.development__container__item:not(:first-child) {
-  display: flex;
-  flex-direction: column;
-  align-items: end;
+.development__container__item.item-2 h3,
+.development__container__item.item-2 p, .development__container__item.item-4 h3,
+.development__container__item.item-4 p {
+  text-align: right;
 }
-.development__container__item:not(:first-child) h3 {
-  align-self: end;
-}
-.development__container__item:not(:first-child)::before {
+.development__container__item.item-2::before, .development__container__item.item-4::before {
   content: "";
   position: absolute;
   top: 0;
   right: 0;
-  width: 50%;
+  width: calc(100% - 10px);
   height: 100%;
   background-color: transparent;
   z-index: -1;
