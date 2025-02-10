@@ -18,6 +18,10 @@
       padding: var(--medium-spacing);
       font-size: var(--small-font-size);
 
+      h3 {
+        color: var(--black-color);
+      }
+
       // fisrt item
       &:first-child::before {
         content: "";
