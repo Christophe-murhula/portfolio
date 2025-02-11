@@ -57,12 +57,17 @@ $border-radius: 5px;
   }
 
   span,
-  &__social {
+  &__social,
+  a:last-of-type {
     align-self: flex-end;
   }
   &__social {
     transform: translateX(
       calc(-1 * var(--large-spacing))
     ); // same spacing as form padding to align with the send button above
+  }
+
+  a:last-of-type {
+    font-size: var(--small-font-size);
   }
 }

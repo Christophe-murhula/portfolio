@@ -71,9 +71,13 @@
   cursor: pointer;
   box-shadow: 0 15px 30px -6px rgba(54, 31, 219, 0.3);
 }
-.contact span, .contact__social {
+.contact span, .contact__social,
+.contact a:last-of-type {
   align-self: flex-end;
 }
 .contact__social {
   transform: translateX(calc(-1 * var(--large-spacing)));
+}
+.contact a:last-of-type {
+  font-size: var(--small-font-size);
 }/*# sourceMappingURL=contact.css.map */
