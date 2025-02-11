@@ -35,6 +35,7 @@
       width: 25vw;
       height: 100vh;
       padding-top: 10%;
+      right: var(--large-spacing);
     }
     @include breakpoint(lg) {
       width: 20vw;

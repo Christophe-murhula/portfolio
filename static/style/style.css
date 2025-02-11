@@ -182,6 +182,7 @@ header .btn-and-social__btn span.bar-2 {
     width: 25vw;
     height: 100vh;
     padding-top: 10%;
+    right: var(--large-spacing);
   }
 }
 @media (min-width: 900px) {
