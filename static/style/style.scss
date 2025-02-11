@@ -32,6 +32,10 @@ body {
 // add margin to the whole main section
 main {
   margin: 0 var(--medium-spacing);
+
+  @include breakpoint(md) {
+    margin: 0 var(--large-spacing);
+  }
 }
 main section:not(.hero, .skills) {
   position: relative;
