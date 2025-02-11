@@ -46,6 +46,11 @@
     align-self: center;
   }
 }
+@media (min-width: 900px) {
+  .development__container {
+    width: 70%;
+  }
+}
 .development__container__item {
   position: relative;
   padding: var(--medium-spacing);
