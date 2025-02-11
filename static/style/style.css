@@ -135,6 +135,12 @@ header .btn-and-social__btn span.bar-2 {
   --cta-font-size: 1.1rem;
 }
 
+@media (min-width: 530px) {
+  .hero {
+    width: 90%;
+    margin: 0 auto;
+  }
+}
 .hero__img {
   position: absolute;
   top: 0;

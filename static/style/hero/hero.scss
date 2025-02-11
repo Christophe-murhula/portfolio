@@ -4,6 +4,11 @@
 @import "../mixins.scss";
 
 .hero {
+  @include breakpoint(md) {
+    width: 90%;
+    margin: 0 auto;
+  }
+
   // hero image
   &__img {
     position: absolute;

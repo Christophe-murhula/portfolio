@@ -23,6 +23,12 @@
   --cta-font-size: 1.1rem;
 }
 
+@media (min-width: 530px) {
+  .hero {
+    width: 90%;
+    margin: 0 auto;
+  }
+}
 .hero__img {
   position: absolute;
   top: 0;
@@ -36,7 +42,7 @@
   overflow: hidden;
   box-shadow: 7px 7px 12px rgba(0, 0, 0, 0.1), -7px -7px 12px rgba(255, 255, 255, 0.9), inset 6px 3.5rem 12px rgba(0, 0, 0, 0.1), inset -5px -5px 10px rgba(255, 255, 255, 0.9);
 }
-@media (min-width: 600px) {
+@media (min-width: 530px) {
   .hero__img {
     width: 25vw;
     height: 100vh;
