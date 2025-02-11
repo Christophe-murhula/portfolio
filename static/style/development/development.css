@@ -55,6 +55,11 @@
   position: relative;
   padding: var(--medium-spacing);
 }
+@media (min-width: 900px) {
+  .development__container__item {
+    padding: var(--large-spacing);
+  }
+}
 .development__container__item h3 {
   color: var(--black-color);
 }

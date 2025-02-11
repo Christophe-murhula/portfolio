@@ -435,6 +435,11 @@ header .btn-and-social__btn span.bar-2 {
 .skills__desc p {
   padding: var(--medium-spacing);
 }
+@media (min-width: 900px) {
+  .skills__desc p {
+    padding: var(--large-spacing);
+  }
+}
 .skills__desc p:not(.active) {
   display: none;
 }
@@ -528,6 +533,11 @@ header .btn-and-social__btn span.bar-2 {
 .development__container__item {
   position: relative;
   padding: var(--medium-spacing);
+}
+@media (min-width: 900px) {
+  .development__container__item {
+    padding: var(--large-spacing);
+  }
 }
 .development__container__item h3 {
   color: var(--black-color);

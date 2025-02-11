@@ -30,6 +30,9 @@
       position: relative;
       padding: var(--medium-spacing);
       // font-size: var(--small-font-size);
+      @include breakpoint(lg) {
+        padding: var(--large-spacing);
+      }
 
       h3 {
         color: var(--black-color);

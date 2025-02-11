@@ -110,6 +110,11 @@
 .skills__desc p {
   padding: var(--medium-spacing);
 }
+@media (min-width: 900px) {
+  .skills__desc p {
+    padding: var(--large-spacing);
+  }
+}
 .skills__desc p:not(.active) {
   display: none;
 }

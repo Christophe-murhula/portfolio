@@ -71,6 +71,9 @@ $diviser-height: 0.8rem;
 
     & p {
       padding: var(--medium-spacing);
+      @include breakpoint(lg) {
+        padding: var(--large-spacing);
+      }
 
       &:not(.active) {
         display: none;
