@@ -291,16 +291,27 @@
                 <span>text me right now</span>
                 <!-- contact form -->
                 <form action="" class="contact__form">
-                    <label for="name">name</label>
-                    <input type="text" name="name" id="name" placeholder="Name" class="contact__form--name"
-                        autocomplete="cc-name">
-                    <label for="email">email</label>
-                    <input type="email" name="email" id="email" placeholder="Email" class="contact__form--email"
-                        autocomplete="email">
-                    <label for="message">message</label>
-                    <textarea name="message" id="message" placeholder="Message"
-                        class="contact__form--message"></textarea>
-                    <button type="submit" class="contact__form--submit">Send</button>
+                    <div class="name-email">
+                        <div>
+                            <label for="name">name</label>
+                            <input type="text" name="name" id="name" placeholder="Name" class="contact__form--name"
+                                autocomplete="cc-name">
+                        </div>
+                        <div>
+                            <label for="email">email</label>
+                            <input type="email" name="email" id="email" placeholder="Email" class="contact__form--email"
+                                autocomplete="email">
+                        </div>
+
+                    </div>
+                    <div class="message-submit">
+                        <div>
+                            <label for="message">message</label>
+                            <textarea name="message" id="message" placeholder="Message"
+                                class="contact__form--message"></textarea>
+                        </div>
+                        <button type="submit" class="contact__form--submit">Send</button>
+                    </div>
                 </form>
                 <span>or</span>
                 <!-- social -->

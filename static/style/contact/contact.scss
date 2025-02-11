@@ -18,6 +18,9 @@ $border-radius: 5px;
     transform: translateX(calc(-1 * var(--large-spacing)));
     padding: var(--xxlarge-spacing) var(--xxlarge-spacing) !important;
   }
+  @include breakpoint(lg) {
+    padding: var(--xxlarge-spacing) calc(var(--xxlarge-spacing) * 2) !important;
+  }
 
   // reposition the pseudo-title cuz padding has been modified
   & .pseudo-title {
@@ -30,6 +33,34 @@ $border-radius: 5px;
     flex-direction: column;
     padding: 0 var(--large-spacing);
     border-right: 1px solid var(--background-color);
+    @include breakpoint(lg) {
+      width: 65%;
+      align-self: end;
+      & .name-email {
+        display: flex;
+        gap: var(--small-spacing);
+        width: 90%;
+        margin-top: var(--small-spacing);
+        margin-bottom: var(--xsmall-spacing);
+        // for labels, we add a padding on top
+        & > div {
+          display: flex;
+          flex-direction: column;
+        }
+        & input[name="email"] {
+          width: 100%;
+        }
+      }
+      & .message-submit {
+        display: flex;
+        gap: var(--small-spacing);
+        div {
+          flex: 2;
+          display: flex;
+          flex-direction: column;
+        }
+      }
+    }
 
     label {
       display: block;
