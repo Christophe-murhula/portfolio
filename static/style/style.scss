@@ -48,6 +48,12 @@ main section:not(.hero) h2 {
   margin-bottom: var(--medium-spacing);
   @include breakpoint(lg) {
     margin-bottom: var(--large-spacing);
+    margin-left: var(--xxlarge-spacing);
+  }
+}
+.pseudo-title {
+  @include breakpoint(lg) {
+    margin-left: var(--xxlarge-spacing);
   }
 }
 
