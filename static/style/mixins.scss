@@ -1,6 +1,6 @@
 @mixin breakpoint($point) {
   @if $point == md {
-    @media (min-width: 600px) {
+    @media (min-width: 530px) {
       @content;
     }
   } @else if $point == lg {
