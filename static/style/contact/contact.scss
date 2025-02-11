@@ -1,5 +1,7 @@
 // import variables.scss
 @import "../variables.scss";
+// import mixins.scss
+@import "../mixins.scss";
 
 $border-radius: 5px;
 
@@ -11,6 +13,11 @@ $border-radius: 5px;
   width: calc(100% + (var(--medium-spacing) * 2));
   transform: translateX(calc(-1 * var(--medium-spacing)));
   padding: var(--xxlarge-spacing) var(--medium-spacing) !important;
+  @include breakpoint(md) {
+    width: calc(100% + (var(--large-spacing) * 2));
+    transform: translateX(calc(-1 * var(--large-spacing)));
+    padding: var(--xxlarge-spacing) var(--xxlarge-spacing) !important;
+  }
 
   // reposition the pseudo-title cuz padding has been modified
   & .pseudo-title {

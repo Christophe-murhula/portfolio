@@ -584,6 +584,13 @@ header .btn-and-social__btn span.bar-2 {
   transform: translateX(calc(-1 * var(--medium-spacing)));
   padding: var(--xxlarge-spacing) var(--medium-spacing) !important;
 }
+@media (min-width: 530px) {
+  .contact {
+    width: calc(100% + var(--large-spacing) * 2);
+    transform: translateX(calc(-1 * var(--large-spacing)));
+    padding: var(--xxlarge-spacing) var(--xxlarge-spacing) !important;
+  }
+}
 .contact .pseudo-title {
   top: var(--xxlarge-spacing) !important;
   background-color: var(--white-color) !important;
