@@ -43,10 +43,15 @@
      object-fit: cover;
 }
 .hero__content {
+  position: relative;
   display: flex;
   flex-direction: column;
   width: 55vw;
   margin-bottom: calc(var(--xxlarge-spacing) + var(--medium-spacing));
+}
+.hero__content--description {
+  position: absolute;
+  top: calc(-1 * (var(--large-spacing) - var(--xsmall-spacing)));
 }
 .hero__content h1 {
   margin-bottom: var(--xlarge-spacing);
