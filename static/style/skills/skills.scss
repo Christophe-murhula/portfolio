@@ -1,5 +1,7 @@
 // import variables.scss
 @import "../variables.scss";
+// import mixins.scss
+@import "../mixins.scss";
 
 $border-radius: 5px;
 $diviser-height: 0.8rem;
@@ -9,11 +11,18 @@ $diviser-height: 0.8rem;
 
   &__container {
     position: relative;
+    @include breakpoint(md) {
+      display: flex;
+      flex-direction: column;
+    }
   }
 
   &__titles {
     display: flex;
     flex-direction: row;
+    @include breakpoint(md) {
+      justify-content: center;
+    }
 
     h3 {
       position: relative;
@@ -52,6 +61,10 @@ $diviser-height: 0.8rem;
   &__desc {
     background-color: var(--white-color);
     border-radius: $border-radius;
+    @include breakpoint(md) {
+      width: 80%;
+      align-self: center;
+    }
 
     & p {
       padding: var(--medium-spacing);

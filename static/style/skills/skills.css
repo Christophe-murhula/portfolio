@@ -29,9 +29,20 @@
 .skills__container {
   position: relative;
 }
+@media (min-width: 530px) {
+  .skills__container {
+    display: flex;
+    flex-direction: column;
+  }
+}
 .skills__titles {
   display: flex;
   flex-direction: row;
+}
+@media (min-width: 530px) {
+  .skills__titles {
+    justify-content: center;
+  }
 }
 .skills__titles h3 {
   position: relative;
@@ -84,6 +95,12 @@
 .skills__desc {
   background-color: var(--white-color);
   border-radius: 5px;
+}
+@media (min-width: 530px) {
+  .skills__desc {
+    width: 80%;
+    align-self: center;
+  }
 }
 .skills__desc p {
   padding: var(--medium-spacing);
