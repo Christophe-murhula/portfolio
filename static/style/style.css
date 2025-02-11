@@ -343,6 +343,9 @@ header .btn-and-social__btn span.bar-2 {
   grid-column: span 2;
   width: 90%;
 }
+.works__container__work.expanded button.plusBtn {
+  transform: rotate(180deg);
+}
 
 :root {
   --primary-color: rgb(54, 31, 219);

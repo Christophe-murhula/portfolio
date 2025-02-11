@@ -82,4 +82,7 @@
 .works__container__work.expanded {
   grid-column: span 2;
   width: 90%;
+}
+.works__container__work.expanded button.plusBtn {
+  transform: rotate(180deg);
 }/*# sourceMappingURL=works.css.map */
