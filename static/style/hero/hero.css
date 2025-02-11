@@ -59,6 +59,7 @@
   .hero__img {
     width: 20vw;
     padding-top: 5%;
+    right: calc(var(--xxlarge-spacing) * 3);
   }
 }
 .hero__img img {
