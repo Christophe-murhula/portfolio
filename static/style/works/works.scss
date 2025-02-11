@@ -1,5 +1,7 @@
 // import variables.scss
 @import "../variables.scss";
+// import mixins.scss
+@import "../mixins.scss";
 
 .works {
   &__container {
@@ -7,6 +9,9 @@
     grid-template-columns: 1fr 1fr;
     grid-template-rows: auto;
     gap: var(--large-spacing) var(--small-spacing);
+    @include breakpoint(md) {
+      gap: var(--large-spacing) var(--medium-spacing);
+    }
 
     &__work {
       position: relative;
