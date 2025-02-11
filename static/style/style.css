@@ -155,7 +155,8 @@ header .btn-and-social__btn span.bar-2 {
 }
 @media (min-width: 900px) {
   .hero {
-    padding: var(--xxlarge-spacing);
+    width: 100%;
+    padding: var(--xxlarge-spacing) 0;
   }
 }
 .hero__img {
@@ -181,8 +182,8 @@ header .btn-and-social__btn span.bar-2 {
 @media (min-width: 900px) {
   .hero__img {
     width: 20vw;
-    padding-top: 5%;
-    right: calc(var(--xxlarge-spacing) * 3);
+    max-height: 80vh;
+    right: calc(var(--xxlarge-spacing) * 2);
   }
 }
 .hero__img img {
@@ -207,6 +208,11 @@ header .btn-and-social__btn span.bar-2 {
   line-height: 110%;
   font-size: var(--h1-font-size);
 }
+@media (min-width: 900px) {
+  .hero__content h1 {
+    font-size: calc(var(--h1-font-size) * 1.82);
+  }
+}
 .hero__content__subcontent--quote {
   font-size: var(--small-font-size);
   border-left: 2px solid var(--primary-color);
@@ -216,6 +222,11 @@ header .btn-and-social__btn span.bar-2 {
 @media (min-width: 530px) {
   .hero__content__subcontent--quote {
     padding: 0 var(--medium-spacing);
+  }
+}
+@media (min-width: 900px) {
+  .hero__content__subcontent--quote {
+    padding: 0 var(--large-spacing);
   }
 }
 .hero__content__subcontent--quote-author {
@@ -829,7 +840,7 @@ main {
 }
 @media (min-width: 900px) {
   main {
-    margin: 0 calc(var(--xxlarge-spacing) * 3);
+    margin: 0 calc(var(--xxlarge-spacing) * 2);
   }
 }
 
@@ -840,6 +851,11 @@ main section:not(.hero, .skills) {
 
 main section:not(.hero) h2 {
   margin-bottom: var(--medium-spacing);
+}
+@media (min-width: 900px) {
+  main section:not(.hero) h2 {
+    margin-bottom: var(--large-spacing);
+  }
 }
 
 a {

@@ -37,7 +37,7 @@ main {
     margin: 0 var(--large-spacing);
   }
   @include breakpoint(lg) {
-    margin: 0 calc(var(--xxlarge-spacing) * 3);
+    margin: 0 calc(var(--xxlarge-spacing) * 2);
   }
 }
 main section:not(.hero, .skills) {
@@ -46,6 +46,9 @@ main section:not(.hero, .skills) {
 }
 main section:not(.hero) h2 {
   margin-bottom: var(--medium-spacing);
+  @include breakpoint(lg) {
+    margin-bottom: var(--large-spacing);
+  }
 }
 
 a {
