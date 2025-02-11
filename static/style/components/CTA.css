@@ -23,7 +23,7 @@
   --cta-font-size: 1.1rem;
 }
 
-#CTA {
+a.CTA {
   position: relative;
   display: flex;
   justify-content: center;
@@ -38,7 +38,7 @@
   border-radius: 3px;
   box-shadow: 8px 8px 24px rgba(54, 31, 219, 0.15), -4px -4px 10px rgb(255, 255, 255);
 }
-#CTA span {
+a.CTA span {
   font-size: var(--cta-font-size);
   position: relative;
   top: -0.1rem;

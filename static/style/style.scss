@@ -41,6 +41,7 @@ main {
   }
 }
 main section:not(.hero, .skills) {
+  overflow: hidden;
   position: relative;
   padding: calc(var(--xxlarge-spacing) + var(--medium-spacing)) 0;
 }
@@ -62,7 +63,7 @@ a {
   color: var(--tertiary-color);
 }
 button,
-#CTA {
+a.CTA {
   font-family: var(--button-font);
   cursor: pointer;
   border: none;
@@ -99,6 +100,7 @@ h3 {
 // sections h2 pseudo-titles
 main section:not(.hero) div.pseudo-title {
   position: absolute;
+  width: 100%;
   top: calc(
     var(--xxlarge-spacing) + var(--medium-spacing)
   ); // same as sections padding
