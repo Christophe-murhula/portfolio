@@ -1,3 +1,11 @@
 // CTA buttons
 const ctaButtons = document.querySelectorAll('button.CTA');
-console.log(ctaButtons);
+ctaButtons.forEach((ctaButton) => {
+    ctaButton.addEventListener("click", function (event) {
+        event.preventDefault();
+        let input = document.getElementById("name");
+  input.focus();
+  input.click();
+    });
+});
+  
