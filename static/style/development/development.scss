@@ -1,8 +1,14 @@
 // import variables.scss
 @import "../variables.scss";
+// import mixins.scss
+@import "../mixins.scss";
 
 .development {
   position: relative;
+  @include breakpoint(md) {
+    display: flex;
+    flex-direction: column;
+  }
 
   &__title {
     margin-bottom: var(--medium-spacing);
@@ -12,6 +18,10 @@
     position: relative;
     display: flex;
     flex-direction: column;
+    @include breakpoint(md) {
+      width: 80%;
+      align-self: center;
+    }
 
     &__item {
       position: relative;

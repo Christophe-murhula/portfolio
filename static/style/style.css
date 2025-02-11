@@ -442,6 +442,12 @@ header .btn-and-social__btn span.bar-2 {
 .development {
   position: relative;
 }
+@media (min-width: 530px) {
+  .development {
+    display: flex;
+    flex-direction: column;
+  }
+}
 .development__title {
   margin-bottom: var(--medium-spacing);
 }
@@ -449,6 +455,12 @@ header .btn-and-social__btn span.bar-2 {
   position: relative;
   display: flex;
   flex-direction: column;
+}
+@media (min-width: 530px) {
+  .development__container {
+    width: 80%;
+    align-self: center;
+  }
 }
 .development__container__item {
   position: relative;
