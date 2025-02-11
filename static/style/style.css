@@ -427,6 +427,11 @@ header .btn-and-social__btn span.bar-2 {
     align-self: center;
   }
 }
+@media (min-width: 900px) {
+  .skills__desc {
+    width: 70%;
+  }
+}
 .skills__desc p {
   padding: var(--medium-spacing);
 }

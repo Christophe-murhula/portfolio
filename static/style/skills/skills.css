@@ -102,6 +102,11 @@
     align-self: center;
   }
 }
+@media (min-width: 900px) {
+  .skills__desc {
+    width: 70%;
+  }
+}
 .skills__desc p {
   padding: var(--medium-spacing);
 }

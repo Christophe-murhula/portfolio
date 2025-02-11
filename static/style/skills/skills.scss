@@ -65,6 +65,9 @@ $diviser-height: 0.8rem;
       width: 80%;
       align-self: center;
     }
+    @include breakpoint(lg) {
+      width: 70%;
+    }
 
     & p {
       padding: var(--medium-spacing);
