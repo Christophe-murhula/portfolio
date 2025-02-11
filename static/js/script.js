@@ -16,15 +16,15 @@ ctaButtons.forEach((ctaButton) => {
     worksButtons.forEach((worksButton) => {
         worksButton.addEventListener("click", function (event) {
             event.preventDefault();
+            let worksContent = worksButton.parentElement;
             // check if any works container is expanded, and close it
             worksContainers.forEach((worksContainer) => {
-                if (worksContainer.classList.contains("expanded")) {
+                if (worksContainer!== worksContent && worksContainer.classList.contains("expanded")) {
                     worksContainer.classList.remove("expanded");
                 }
             });
             // expand the clicked works container
-            let worksContent = worksButton.parentElement;
-            worksContent.classList.add("expanded");
+            worksContent.classList.toggle("expanded");
         });
     });
 }
