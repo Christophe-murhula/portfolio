@@ -12,6 +12,10 @@
     @include breakpoint(md) {
       gap: var(--large-spacing) var(--medium-spacing);
     }
+    @include breakpoint(lg) {
+      gap: calc(var(--large-spacing) + var(--small-spacing))
+        var(--large-spacing);
+    }
 
     &__work {
       position: relative;

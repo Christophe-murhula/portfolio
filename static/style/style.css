@@ -288,6 +288,11 @@ header .btn-and-social__btn span.bar-2 {
     gap: var(--large-spacing) var(--medium-spacing);
   }
 }
+@media (min-width: 900px) {
+  .works__container {
+    gap: calc(var(--large-spacing) + var(--small-spacing)) var(--large-spacing);
+  }
+}
 .works__container__work {
   position: relative;
   display: flex;
