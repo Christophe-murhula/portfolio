@@ -27,6 +27,9 @@
       font-size: calc(var(--small-font-size) - 0.05rem);
       gap: var(--small-spacing);
       box-shadow: 0 18px 40px -12px rgba(54, 31, 219, 0.2);
+      @include breakpoint(lg) {
+        padding: var(--medium-spacing);
+      }
 
       &--img {
         width: 100%;
@@ -46,6 +49,10 @@
         position: absolute;
         bottom: var(--small-spacing);
         right: var(--small-spacing);
+        @include breakpoint(lg) {
+          bottom: var(--medium-spacing);
+          right: var(--medium-spacing);
+        }
       }
 
       &--link {

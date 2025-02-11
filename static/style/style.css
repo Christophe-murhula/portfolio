@@ -304,6 +304,11 @@ header .btn-and-social__btn span.bar-2 {
   gap: var(--small-spacing);
   box-shadow: 0 18px 40px -12px rgba(54, 31, 219, 0.2);
 }
+@media (min-width: 900px) {
+  .works__container__work {
+    padding: var(--medium-spacing);
+  }
+}
 .works__container__work--img {
   width: 100%;
   border-radius: var(--xsmall-spacing) var(--xsmall-spacing) 0 0;
@@ -314,6 +319,12 @@ header .btn-and-social__btn span.bar-2 {
   position: absolute;
   bottom: var(--small-spacing);
   right: var(--small-spacing);
+}
+@media (min-width: 900px) {
+  .works__container__work--plus-button {
+    bottom: var(--medium-spacing);
+    right: var(--medium-spacing);
+  }
 }
 .works__container__work--link {
   list-style-type: none;
