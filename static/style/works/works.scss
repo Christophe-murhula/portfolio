@@ -37,14 +37,6 @@
         object-fit: cover;
       }
 
-      //   &--title {
-      //     margin: var(--small-spacing) 0;
-      //   }
-
-      //   &--description {
-      //     margin-bottom: var(--small-spacing);
-      //   }
-
       &--plus-button {
         position: absolute;
         bottom: var(--small-spacing);
@@ -61,6 +53,11 @@
         display: flex;
         flex-direction: column;
         justify-content: flex-end;
+      }
+
+      &.expanded {
+        grid-column: span 2;
+        width: 90%;
       }
     }
   }

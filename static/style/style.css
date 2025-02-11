@@ -339,6 +339,10 @@ header .btn-and-social__btn span.bar-2 {
   flex-direction: column;
   justify-content: flex-end;
 }
+.works__container__work.expanded {
+  grid-column: span 2;
+  width: 90%;
+}
 
 :root {
   --primary-color: rgb(54, 31, 219);
