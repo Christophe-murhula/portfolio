@@ -68,6 +68,11 @@ header .btn-and-social__btn {
   height: min-content;
   align-items: center;
 }
+@media (min-width: 900px) {
+  header .btn-and-social__btn {
+    display: none;
+  }
+}
 header .btn-and-social__btn span {
   font-size: var(--xlarge-spacing);
   color: var(--secondary-color);

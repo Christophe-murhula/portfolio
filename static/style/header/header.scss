@@ -1,5 +1,7 @@
 // import variables.scss
 @import "../variables.scss";
+// import mixins.scss
+@import "../mixins.scss";
 
 // header styles
 header {
@@ -54,6 +56,9 @@ header {
       gap: var(--small-spacing);
       height: min-content;
       align-items: center;
+      @include breakpoint(lg) {
+        display: none;
+      }
 
       & span {
         font-size: var(--xlarge-spacing);
