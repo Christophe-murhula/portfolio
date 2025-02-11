@@ -13,6 +13,10 @@ header {
   z-index: 100;
   padding: var(--medium-spacing) var(--large-spacing);
   background-color: var(--white-color);
+  @include breakpoint(lg) {
+    padding: var(--medium-spacing)
+      calc((var(--xxlarge-spacing) * 2) + var(--small-spacing));
+  }
 
   // menu container
   & .menu {
