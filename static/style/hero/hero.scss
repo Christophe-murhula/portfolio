@@ -8,6 +8,10 @@
     width: 90%;
     margin: 0 auto;
   }
+  @include breakpoint(lg) {
+    width: 75%;
+    padding: var(--xxlarge-spacing);
+  }
 
   // hero image
   &__img {

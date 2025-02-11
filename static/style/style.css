@@ -153,6 +153,12 @@ header .btn-and-social__btn span.bar-2 {
     margin: 0 auto;
   }
 }
+@media (min-width: 900px) {
+  .hero {
+    width: 75%;
+    padding: var(--xxlarge-spacing);
+  }
+}
 .hero__img {
   position: absolute;
   top: 0;
