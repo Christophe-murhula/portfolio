@@ -87,6 +87,11 @@
           padding: 0 var(--xxlarge-spacing);
           margin-bottom: var(--large-spacing);
         }
+        @include breakpoint(lg) {
+          text-align: center;
+          transform: translateX(calc(var(--xlarge-spacing)));
+          margin-bottom: var(--xlarge-spacing);
+        }
       }
     }
 

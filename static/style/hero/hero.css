@@ -106,6 +106,13 @@
     margin-bottom: var(--large-spacing);
   }
 }
+@media (min-width: 900px) {
+  .hero__content__subcontent--quote-author {
+    text-align: center;
+    transform: translateX(calc(var(--xlarge-spacing)));
+    margin-bottom: var(--xlarge-spacing);
+  }
+}
 .hero__content--cta {
   align-self: center;
 }/*# sourceMappingURL=hero.css.map */
