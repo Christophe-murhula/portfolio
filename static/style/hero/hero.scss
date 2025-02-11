@@ -72,6 +72,10 @@
         text-align: right;
         font-weight: 500;
         margin-bottom: var(--medium-spacing);
+
+        @include breakpoint(md) {
+          margin-bottom: var(--large-spacing);
+        }
       }
     }
 

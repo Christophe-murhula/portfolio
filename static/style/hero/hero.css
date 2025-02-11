@@ -83,6 +83,11 @@
   font-weight: 500;
   margin-bottom: var(--medium-spacing);
 }
+@media (min-width: 530px) {
+  .hero__content__subcontent--quote-author {
+    margin-bottom: var(--large-spacing);
+  }
+}
 .hero__content--cta {
   align-self: center;
 }/*# sourceMappingURL=hero.css.map */
