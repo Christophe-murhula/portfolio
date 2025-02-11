@@ -24,6 +24,13 @@ header {
     @include breakpoint(lg) {
       transform: scaleY(1);
       height: auto;
+      position: absolute;
+      top: calc(
+        0.1rem + var(--medium-spacing)
+      ); // to respect the header padding
+      // center the menu
+      left: 50%;
+      transform: translateX(-50%);
     }
   }
 

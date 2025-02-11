@@ -44,6 +44,10 @@ header .menu {
   header .menu {
     transform: scaleY(1);
     height: auto;
+    position: absolute;
+    top: calc(0.1rem + var(--medium-spacing));
+    left: 50%;
+    transform: translateX(-50%);
   }
 }
 header .menu ul {
