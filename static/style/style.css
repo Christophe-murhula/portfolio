@@ -189,6 +189,11 @@ header .btn-and-social__btn span.bar-2 {
   padding: 0 var(--small-spacing);
   margin-bottom: var(--xsmall-spacing);
 }
+@media (min-width: 530px) {
+  .hero__content__subcontent--quote {
+    padding: 0 var(--medium-spacing);
+  }
+}
 .hero__content__subcontent--quote-author {
   padding: 0 var(--large-spacing);
   text-align: right;
@@ -197,6 +202,7 @@ header .btn-and-social__btn span.bar-2 {
 }
 @media (min-width: 530px) {
   .hero__content__subcontent--quote-author {
+    padding: 0 var(--xxlarge-spacing);
     margin-bottom: var(--large-spacing);
   }
 }
