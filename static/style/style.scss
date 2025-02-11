@@ -36,6 +36,9 @@ main {
   @include breakpoint(md) {
     margin: 0 var(--large-spacing);
   }
+  @include breakpoint(lg) {
+    margin: 0 calc(var(--xxlarge-spacing) * 3);
+  }
 }
 main section:not(.hero, .skills) {
   position: relative;

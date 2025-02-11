@@ -155,7 +155,6 @@ header .btn-and-social__btn span.bar-2 {
 }
 @media (min-width: 900px) {
   .hero {
-    width: 75%;
     padding: var(--xxlarge-spacing);
   }
 }
@@ -819,6 +818,11 @@ main {
 @media (min-width: 530px) {
   main {
     margin: 0 var(--large-spacing);
+  }
+}
+@media (min-width: 900px) {
+  main {
+    margin: 0 calc(var(--xxlarge-spacing) * 3);
   }
 }
 
