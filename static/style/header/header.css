@@ -40,12 +40,24 @@ header .menu {
   height: 0;
   overflow: hidden;
 }
+@media (min-width: 900px) {
+  header .menu {
+    transform: scaleY(1);
+    height: auto;
+  }
+}
 header .menu ul {
   list-style-type: none;
   display: flex;
   flex-direction: column;
   gap: var(--medium-spacing);
   padding: var(--small-spacing) 0;
+}
+@media (min-width: 900px) {
+  header .menu ul {
+    flex-direction: row;
+    padding: 0;
+  }
 }
 header .menu ul li {
   font-weight: 500;
