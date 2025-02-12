@@ -61,9 +61,35 @@ ctaButtons.forEach((ctaButton) => {
 {
     const hamburger = document.getElementById("menu-btn");
     const nav = document.querySelector('nav.menu');
+    const header = document.querySelector('header'); // gotta add a border bottom to the header
     hamburger.addEventListener("click", function (event) {
         event.preventDefault();
         nav.classList.toggle("expanded");
+
+        // add a border bottom to the header when the menu is expanded
+        header.classList.toggle("expanded");
+    });
+}
+// close the menu when a menu item is clicked
+{
+    const menuItems = document.querySelectorAll('nav.menu a');
+    menuItems.forEach((menuItem) => {
+        menuItem.addEventListener("click", function (event) {
+            // event.preventDefault();
+            let nav = document.querySelector('nav.menu');
+            nav.classList.remove("expanded");
+
+        });
+    });
+}
+// close the menu when the user clicks outside the header
+{
+    const header = document.querySelector('header');
+    document.addEventListener("click", function (event) {
+        if (!header.contains(event.target)) {
+            let nav = document.querySelector('nav.menu');
+            nav.classList.remove("expanded");
+        }
     });
 }
 
