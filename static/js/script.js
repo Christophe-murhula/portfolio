@@ -37,6 +37,12 @@ ctaButtons.forEach((ctaButton) => {
         skillsTitle.addEventListener("mouseover", function (event) {
             event.preventDefault();
             let skillDescription = skillsDescriptions[index];
+            // remove any active class from other skills titles
+            skillsTitles.forEach((skillsTitle) => {
+                if (skillsTitle !== event.target && skillsTitle.classList.contains("active")) {
+                    skillsTitle.classList.remove("active");
+                }
+            });
             // remove any active class from other skills descriptions
             skillsDescriptions.forEach((skillsDescription) => {
                 if (skillsDescription !== skillsDescriptions[index] && skillsDescription.classList.contains("active")) {
@@ -45,6 +51,8 @@ ctaButtons.forEach((ctaButton) => {
             });
             // add active class to the hovered skills description
             skillDescription.classList.add("active");
+            // add active class to the hovered skills title
+            skillsTitle.classList.add("active");
         });
     });
 }
