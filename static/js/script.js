@@ -57,11 +57,11 @@ ctaButtons.forEach((ctaButton) => {
     });
 }
 
-// humburger menu click, expand/collapse the menu
+// ===================== humburger menu click, expand/collapse the menu =====================
+const header = document.querySelector('header');
 {
     const hamburger = document.getElementById("menu-btn");
     const nav = document.querySelector('nav.menu');
-    const header = document.querySelector('header'); // gotta add a border bottom to the header
     hamburger.addEventListener("click", function (event) {
         event.preventDefault();
         nav.classList.toggle("expanded");
@@ -78,7 +78,7 @@ ctaButtons.forEach((ctaButton) => {
             // event.preventDefault();
             let nav = document.querySelector('nav.menu');
             nav.classList.remove("expanded");
-
+            header.classList.remove("expanded");
         });
     });
 }
@@ -89,6 +89,7 @@ ctaButtons.forEach((ctaButton) => {
         if (!header.contains(event.target)) {
             let nav = document.querySelector('nav.menu');
             nav.classList.remove("expanded");
+            header.classList.remove("expanded");
         }
     });
 }
