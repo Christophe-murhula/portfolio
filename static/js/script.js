@@ -109,8 +109,8 @@ function sendEmail(data) {
         email: data.email,
         message: data.message,
     })
-    .then(() => console.log("Email sent successfully!"))
-    .catch((error) => console.error("Email sending failed:", error));
+    .then(() => console.log(""))
+        .catch((error) => { throw error; });
 }
 
 /**
@@ -193,16 +193,14 @@ document.addEventListener("DOMContentLoaded", () => {
         textSpan.classList.add("check");
         submitButton.disabled = true;
         spinner.classList.add("spin");
+        // wait 500 milliseconds before sending the email
+        await new Promise((resolve) => setTimeout(resolve, 500));
 
         // Send email
         sendEmail(data).then(() => {
             // alert("Email sent successfully!");
             form.reset(); // Reset form fields
-        })
-        .catch((error) => {
-            alert(`Failed to send email: ${error}. Please try again later.`);
-        })
-        .finally(() => {
+
             // Reset button state
             submitButton.disabled = false;
             spinner.classList.remove("spin");
@@ -215,7 +213,19 @@ document.addEventListener("DOMContentLoaded", () => {
                 textSpan.classList.remove("check");
                 checkSpan.classList.remove("check");
             }, 2000);
-        });
+        })
+        .catch((error) => {
+            // Reset button state
+            submitButton.disabled = false;
+            spinner.classList.remove("spin");
+            // change text to error message
+            textSpan.classList.remove("check");
+            textSpan.innerHTML = "Error";
+            // reset text after 2 seconds
+            setTimeout(() => {
+                 textSpan.innerHTML = "Send";
+             }, 2000);
+        })
         });
 });
 
