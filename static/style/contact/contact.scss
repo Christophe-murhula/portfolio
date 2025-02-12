@@ -69,6 +69,11 @@ $border-radius: 5px;
 
     label {
       display: block;
+
+      & span.error {
+        color: red;
+        font-size: var(--small-font-size);
+      }
     }
 
     input {

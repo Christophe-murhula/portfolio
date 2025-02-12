@@ -760,6 +760,10 @@ header .btn-and-social__btn span.bar-2 {
 .contact__form label {
   display: block;
 }
+.contact__form label span.error {
+  color: red;
+  font-size: var(--small-font-size);
+}
 .contact__form input {
   margin-bottom: var(--xsmall-spacing);
   height: calc(var(--medium-spacing) + var(--small-spacing));
