@@ -1,4 +1,4 @@
-// CTA buttons
+// CTA buttons click redirect to the input (name) field
 const ctaButtons = document.querySelectorAll('button.CTA');
 ctaButtons.forEach((ctaButton) => {
     ctaButton.addEventListener("click", function (event) {
