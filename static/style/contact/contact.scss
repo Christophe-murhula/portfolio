@@ -37,7 +37,7 @@ $border-radius: 5px;
       width: 65%;
       align-self: end;
       & .name-email {
-        display: flex;
+        flex-direction: row;
         gap: var(--small-spacing);
         width: 90%;
         margin-top: var(--small-spacing);
@@ -52,7 +52,7 @@ $border-radius: 5px;
         }
       }
       & .message-submit {
-        display: flex;
+        flex-direction: row;
         gap: var(--small-spacing);
         div {
           flex: 2;
@@ -154,7 +154,7 @@ $border-radius: 5px;
     }
   }
 
-  span,
+  & > span,
   &__social,
   a:last-of-type {
     align-self: flex-end;

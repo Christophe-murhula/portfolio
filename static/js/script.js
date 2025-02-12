@@ -122,29 +122,53 @@ function sendEmail(data) {
 */
 function validateEmail(name, email, message) {
     const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
-    if (name === "" || email === "" || message === "") {
-        alert("Please fill in all fields.");
+    // Init the error message
+    let errorMessage = "";
+    // Get the fields labels
+    const nameField = document.querySelector("label[for='name']");
+    const emailField = document.querySelector("label[for='email']");
+    const messageField = document.querySelector("label[for='message']");
+    if (name === "" && email === "" && message === "") {
+        errorMessage = "Please fill in all fields";
+        nameField.innerHTML = `name <span class="error">(${errorMessage})</span>`;
+        emailField.innerHTML = `email <span class="error">(${errorMessage})</span>`;
+        messageField.innerHTML = `message <span class="error">(${errorMessage})</span>`;
         return false;
     } else if (!emailRegex.test(email)) {
-        alert("Please enter a valid email address.");
+        errorMessage = "Please enter a valid email address";
+        emailField.innerHTML = `email <span class="error">(${errorMessage})</span>`;
+        // reinitialize the error message for other fields
+        nameField.innerHTML = "name";
+        messageField.innerHTML = "message";
         return false;
     } else if (message.length < 10) {
-        alert("Too short message. Please describe your request in more detail.");
+        errorMessage = "Too short message";
+        messageField.innerHTML = `message <span class="error">(${errorMessage})</span>`;
+        // reinitialize the error message for other fields
+        nameField.innerHTML = "name";
+        emailField.innerHTML = "email";
         return false;
     } else if (name.length < 2) {
-        alert("Please enter a valid name.");
+        errorMessage = "Please enter a valid name.";
+        nameField.innerHTML = `name <span class="error">(${errorMessage})</span>`;
+        // reinitialize the error message for other fields
+        emailField.innerHTML = "email";
+        messageField.innerHTML = "message";
         return false;
     }
+    // reinitialize the error message for all fields
+    nameField.innerHTML = "name";
+    emailField.innerHTML = "email";
+    messageField.innerHTML = "message";
+
     return true;
 }
+
 document.addEventListener("DOMContentLoaded", () => {
     const form = document.querySelector(".contact__form");
     const emailInput = document.querySelector(".contact__form--email");
     const submitButton = document.querySelector(".contact__form--submit");
     
-    // const spinner = document.createElement("span"); // Create spinner
-    // spinner.classList.add("spinner"); // Add CSS class for styling
-    // submitButton.appendChild(spinner); // Attach to button
     const spinner = document.querySelector(".contact__form--submit .spinner");
 
     form.addEventListener("submit", async (e) => {

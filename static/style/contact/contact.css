@@ -60,7 +60,7 @@
     align-self: end;
   }
   .contact__form .name-email {
-    display: flex;
+    flex-direction: row;
     gap: var(--small-spacing);
     width: 90%;
     margin-top: var(--small-spacing);
@@ -74,7 +74,7 @@
     width: 100%;
   }
   .contact__form .message-submit {
-    display: flex;
+    flex-direction: row;
     gap: var(--small-spacing);
   }
   .contact__form .message-submit div {
@@ -162,7 +162,7 @@
 .contact__form--submit span.material-symbols-rounded.check {
   transform: translateX(0);
 }
-.contact span, .contact__social,
+.contact > span, .contact__social,
 .contact a:last-of-type {
   align-self: flex-end;
 }
