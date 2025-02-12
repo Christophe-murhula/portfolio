@@ -35,8 +35,9 @@ $diviser-height: 0.8rem;
       // align contents
       display: flex;
       align-items: center;
-
-      margin-bottom: $diviser-height;
+      // cursor
+      cursor: pointer;
+      margin-bottom: $diviser-height; // to avoid the diviser to overlap the title
       // hide the diviser for non active titles
       &:not(.active) {
         & div.skills__div {

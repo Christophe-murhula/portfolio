@@ -404,6 +404,7 @@ header .btn-and-social__btn span.bar-2 {
   height: min-content;
   display: flex;
   align-items: center;
+  cursor: pointer;
   margin-bottom: 0.8rem;
 }
 .skills__titles h3:not(.active) div.skills__div {
