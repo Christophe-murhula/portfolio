@@ -28,4 +28,24 @@ ctaButtons.forEach((ctaButton) => {
         });
     });
 }
+
+// skills title hover effect (change text description)
+{
+    const skillsTitles = document.querySelectorAll('.skills__titles h3');
+    const skillsDescriptions = document.querySelectorAll('.skills__desc p');
+    skillsTitles.forEach((skillsTitle, index) => {
+        skillsTitle.addEventListener("mouseover", function (event) {
+            event.preventDefault();
+            let skillDescription = skillsDescriptions[index];
+            // remove any active class from other skills descriptions
+            skillsDescriptions.forEach((skillsDescription) => {
+                if (skillsDescription !== skillsDescriptions[index] && skillsDescription.classList.contains("active")) {
+                    skillsDescription.classList.remove("active");
+                }
+            });
+            // add active class to the hovered skills description
+            skillDescription.classList.add("active");
+        });
+    });
+}
   
