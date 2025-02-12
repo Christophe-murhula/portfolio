@@ -102,6 +102,7 @@ $border-radius: 5px;
       position: relative;
       overflow: hidden;
 
+      // submit text transition
       & span.text {
         transition: transform 0.3s;
 
@@ -109,7 +110,28 @@ $border-radius: 5px;
           transform: translateX(calc(-2 * var(--xxlarge-spacing)));
         }
       }
+      // submit spinner transition
+      // submit spinner styles & animations
+      & span.spinner {
+        display: none;
+        margin-left: var(--small-spacing);
+        width: var(--medium-spacing);
+        height: var(--medium-spacing);
+        border: 2px solid white;
+        border-top: 2px solid transparent;
+        border-radius: 50%;
+        animation: spin 0.7s linear infinite;
+      }
 
+      @keyframes spin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      // submit icon transition
       & span.material-symbols-rounded {
         align-self: center;
         position: absolute;

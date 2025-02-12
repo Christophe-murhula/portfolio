@@ -115,9 +115,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const emailInput = document.querySelector(".contact__form--email");
     const submitButton = document.querySelector(".contact__form--submit");
     
-    const spinner = document.createElement("span"); // Create spinner
-    spinner.classList.add("spinner"); // Add CSS class for styling
-    submitButton.appendChild(spinner); // Attach to button
+    // const spinner = document.createElement("span"); // Create spinner
+    // spinner.classList.add("spinner"); // Add CSS class for styling
+    // submitButton.appendChild(spinner); // Attach to button
+    const spinner = document.querySelector(".contact__form--submit .spinner");
 
     form.addEventListener("submit", async (e) => {
         e.preventDefault(); // Prevent page reload

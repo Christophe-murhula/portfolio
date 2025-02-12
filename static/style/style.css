@@ -781,6 +781,24 @@ header .btn-and-social__btn span.bar-2 {
 .contact__form--submit span.text.check {
   transform: translateX(calc(-2 * var(--xxlarge-spacing)));
 }
+.contact__form--submit span.spinner {
+  display: none;
+  margin-left: var(--small-spacing);
+  width: var(--medium-spacing);
+  height: var(--medium-spacing);
+  border: 2px solid white;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
 .contact__form--submit span.material-symbols-rounded {
   align-self: center;
   position: absolute;
@@ -1044,24 +1062,4 @@ footer {
   text-align: center;
   background-color: var(--secondary-color);
   color: var(--tertiary-color);
-}
-
-.spinner {
-  display: none;
-  margin-left: var(--small-spacing);
-  width: var(--medium-spacing);
-  height: var(--medium-spacing);
-  border: 2px solid white;
-  border-top: 2px solid transparent;
-  border-radius: 50%;
-  animation: spin 0.7s linear infinite;
-}
-
-@keyframes spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
 }/*# sourceMappingURL=style.css.map */
