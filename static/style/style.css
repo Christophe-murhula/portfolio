@@ -782,21 +782,29 @@ header .btn-and-social__btn span.bar-2 {
   transform: translateX(calc(-2 * var(--xxlarge-spacing)));
 }
 .contact__form--submit span.spinner {
-  display: none;
-  margin-left: var(--small-spacing);
   width: var(--medium-spacing);
   height: var(--medium-spacing);
   border: 2px solid white;
   border-top: 2px solid transparent;
   border-radius: 50%;
-  animation: spin 0.7s linear infinite;
+  rotate: 0deg;
+  align-self: center;
+  position: absolute;
+  transform-origin: center center;
+  transform: translateX(calc(2 * var(--xxlarge-spacing)));
+  transition: transform 0.3s;
+  animation: spin 0.7s linear 0.3s infinite paused;
+}
+.contact__form--submit span.spinner.spin {
+  transform: translateX(0);
+  animation-play-state: running;
 }
 @keyframes spin {
   from {
-    transform: rotate(0deg);
+    rotate: 0deg;
   }
   to {
-    transform: rotate(360deg);
+    rotate: 360deg;
   }
 }
 .contact__form--submit span.material-symbols-rounded {

@@ -137,9 +137,11 @@ document.addEventListener("DOMContentLoaded", () => {
             message: e.target.message.value.trim(),
         };
 
-        // Show spinner effect
+        // Hide text & how spinner effect
+        let textSpan = document.querySelector(".contact__form--submit .text");
+        textSpan.classList.add("check");
         submitButton.disabled = true;
-        spinner.style.display = "inline-block";
+        spinner.classList.add("spin");
 
         // Send email
         sendEmail(data).then(() => {
@@ -152,10 +154,8 @@ document.addEventListener("DOMContentLoaded", () => {
         .finally(() => {
             // Reset button state
             submitButton.disabled = false;
-            spinner.style.display = "none";
+            spinner.classList.remove("spin");
             // add check
-            let textSpan = document.querySelector(".contact__form--submit .text");
-            textSpan.classList.add("check");
             let checkSpan = document.querySelector(".contact__form--submit .material-symbols-rounded");
             checkSpan.classList.add("check");
 
