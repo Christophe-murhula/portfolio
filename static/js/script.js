@@ -66,3 +66,82 @@ ctaButtons.forEach((ctaButton) => {
         nav.classList.toggle("expanded");
     });
 }
+
+// ======================================= FORM TREATEMENTS =======================================
+
+/** 
+ * Function to simulate sending email (Replace this with actual API call)
+ * @param {object} data - Object containing name, email and message
+ * @returns {Promise} - Returns a promise that resolves if email is sent successfully, rejects otherwise
+*/
+function sendEmail(data) {
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            Math.random() > 0.2 ? resolve() : reject(); // Simulate success/failure
+        }, 2000); // Simulated delay
+    });
+}
+
+/**
+ * Validate email, name and message fields
+ * @param {string} name - Name input value
+ * @param {string} email - Email input value
+ * @param {string} message - Message input value
+ * @returns {boolean} - Returns true if all fields are valid, false otherwise
+*/
+function validateEmail(name, email, message) {
+    const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    if (name === "" || email === "" || message === "") {
+        alert("Please fill in all fields.");
+        return false;
+    } else if (!emailRegex.test(email)) {
+        alert("Please enter a valid email address.");
+        return false;
+    } else if (message.length < 10) {
+        alert("Too short message. Please describe your request in more detail.");
+        return false;
+    } else if (name.length < 2) {
+        alert("Please enter a valid name.");
+        return false;
+    }
+    return true;
+}
+document.addEventListener("DOMContentLoaded", () => {
+    const form = document.querySelector(".contact__form");
+    const emailInput = document.querySelector(".contact__form--email");
+    const submitButton = document.querySelector(".contact__form--submit");
+    
+    const spinner = document.createElement("span"); // Create spinner
+    spinner.classList.add("spinner"); // Add CSS class for styling
+    submitButton.appendChild(spinner); // Attach to button
+
+    form.addEventListener("submit", async (e) => {
+        e.preventDefault(); // Prevent page reload
+
+        const name = document.querySelector("#name").value.trim();
+        const email = emailInput.value.trim();
+        const message = document.querySelector("#message").value.trim();
+
+        // validate email, name & message
+        if (!validateEmail(name, email, message)) return;
+
+        // Show spinner effect
+        submitButton.disabled = true;
+        spinner.style.display = "inline-block";
+
+        try {
+            // Simulate sending email (Replace this with actual API call)
+            await sendEmail({ name, email, message });
+
+            alert("Email sent successfully!");
+            form.reset(); // Clear form fields
+        } catch (error) {
+            alert("Failed to send email. Please try again.");
+        } finally {
+            // Hide spinner and re-enable button
+            submitButton.disabled = false;
+            spinner.style.display = "none";
+        }
+    });
+});
+
