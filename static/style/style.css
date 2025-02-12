@@ -95,7 +95,7 @@ header::after {
   z-index: -1;
   transform-origin: left;
   transform: scaleX(0);
-  transition: transform 0.3s;
+  transition: transform 0.3s ease 0.1s;
 }
 header.expanded::after {
   transform: scaleX(1);
