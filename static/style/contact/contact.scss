@@ -97,6 +97,29 @@ $border-radius: 5px;
       cursor: pointer;
 
       box-shadow: 0 15px 30px -6px rgba(54, 31, 219, 0.3);
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+
+      & span.text {
+        transition: transform 0.3s;
+
+        &.check {
+          transform: translateX(calc(-2 * var(--xxlarge-spacing)));
+        }
+      }
+
+      & span.material-symbols-rounded {
+        align-self: center;
+        position: absolute;
+        transform: translateX(calc(2 * var(--xxlarge-spacing)));
+        transition: transform 0.3s;
+
+        &.check {
+          transform: translateX(0);
+        }
+      }
     }
   }
 

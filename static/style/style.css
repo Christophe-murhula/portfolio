@@ -770,6 +770,25 @@ header .btn-and-social__btn span.bar-2 {
   border-radius: 5px;
   cursor: pointer;
   box-shadow: 0 15px 30px -6px rgba(54, 31, 219, 0.3);
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.contact__form--submit span.text {
+  transition: transform 0.3s;
+}
+.contact__form--submit span.text.check {
+  transform: translateX(calc(-2 * var(--xxlarge-spacing)));
+}
+.contact__form--submit span.material-symbols-rounded {
+  align-self: center;
+  position: absolute;
+  transform: translateX(calc(2 * var(--xxlarge-spacing)));
+  transition: transform 0.3s;
+}
+.contact__form--submit span.material-symbols-rounded.check {
+  transform: translateX(0);
 }
 .contact span, .contact__social,
 .contact a:last-of-type {

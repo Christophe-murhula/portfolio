@@ -142,16 +142,27 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Send email
         sendEmail(data).then(() => {
-            alert("Email sent successfully!");
+            // alert("Email sent successfully!");
             form.reset(); // Reset form fields
         })
-        .catch(() => {
-            alert("Failed to send email. Please try again later.");
+        .catch((error) => {
+            alert(`Failed to send email: ${error}. Please try again later.`);
         })
         .finally(() => {
             // Reset button state
             submitButton.disabled = false;
-            submitButton.textContent = "Send";
+            spinner.style.display = "none";
+            // add check
+            let textSpan = document.querySelector(".contact__form--submit .text");
+            textSpan.classList.add("check");
+            let checkSpan = document.querySelector(".contact__form--submit .material-symbols-rounded");
+            checkSpan.classList.add("check");
+
+            // toggle check class after 2 seconds
+            setTimeout(() => {
+                textSpan.classList.remove("check");
+                checkSpan.classList.remove("check");
+            }, 2000);
         });
         });
 });
