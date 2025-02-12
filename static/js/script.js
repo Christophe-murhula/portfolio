@@ -75,11 +75,15 @@ ctaButtons.forEach((ctaButton) => {
  * @returns {Promise} - Returns a promise that resolves if email is sent successfully, rejects otherwise
 */
 function sendEmail(data) {
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            Math.random() > 0.2 ? resolve() : reject(); // Simulate success/failure
-        }, 2000); // Simulated delay
-    });
+    emailjs.init(PUBLIC_KEY); // Replace with your actual EmailJS Public Key
+
+    return emailjs.send(SERVICE_ID, TEMPLATE_ID, {
+        name: data.name,
+        email: data.email,
+        message: data.message,
+    })
+    .then(() => console.log("Email sent successfully!"))
+    .catch((error) => console.error("Email sending failed:", error));
 }
 
 /**
@@ -124,24 +128,31 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // validate email, name & message
         if (!validateEmail(name, email, message)) return;
+        // Form data
+
+        const data = {
+            name: e.target.name.value.trim(),
+            email: e.target.email.value.trim(),
+            message: e.target.message.value.trim(),
+        };
 
         // Show spinner effect
         submitButton.disabled = true;
         spinner.style.display = "inline-block";
 
-        try {
-            // Simulate sending email (Replace this with actual API call)
-            await sendEmail({ name, email, message });
-
+        // Send email
+        sendEmail(data).then(() => {
             alert("Email sent successfully!");
-            form.reset(); // Clear form fields
-        } catch (error) {
-            alert("Failed to send email. Please try again.");
-        } finally {
-            // Hide spinner and re-enable button
+            form.reset(); // Reset form fields
+        })
+        .catch(() => {
+            alert("Failed to send email. Please try again later.");
+        })
+        .finally(() => {
+            // Reset button state
             submitButton.disabled = false;
-            spinner.style.display = "none";
-        }
-    });
+            submitButton.textContent = "Send";
+        });
+        });
 });
 
