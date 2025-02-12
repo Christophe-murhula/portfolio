@@ -36,6 +36,12 @@ header {
       left: 50%;
       transform: translateX(-50%);
     }
+
+    // expand the menu
+    &.expanded {
+      transform: scaleY(1);
+      height: auto;
+    }
   }
 
   // menu list
@@ -44,7 +50,7 @@ header {
     display: flex;
     flex-direction: column;
     gap: var(--medium-spacing);
-    padding: var(--small-spacing) 0;
+    padding: var(--large-spacing) var(--medium-spacing);
     @include breakpoint(lg) {
       flex-direction: row;
       padding: 0;

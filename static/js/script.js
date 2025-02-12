@@ -56,4 +56,13 @@ ctaButtons.forEach((ctaButton) => {
         });
     });
 }
-  
+
+// humburger menu click, expand/collapse the menu
+{
+    const hamburger = document.getElementById("menu-btn");
+    const nav = document.querySelector('nav.menu');
+    hamburger.addEventListener("click", function (event) {
+        event.preventDefault();
+        nav.classList.toggle("expanded");
+    });
+}
