@@ -61,6 +61,10 @@ main section:not(.hero) h2 {
 a {
   text-decoration: none;
   color: var(--tertiary-color);
+
+  &:not(.CTA, .menu__item a):hover {
+    color: var(--primary-color);
+  }
 }
 button,
 a.CTA {
