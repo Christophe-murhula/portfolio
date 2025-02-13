@@ -987,6 +987,7 @@ a.CTA:active::before {
   display: flex;
   justify-content: center;
   align-items: center;
+  transition: transform 0.3s ease-out 0.2s;
 }
 .plusBtn span {
   font-size: var(--large-spacing);
