@@ -125,13 +125,38 @@
   position: relative;
   overflow: hidden;
 }
+.contact__form--submit::before, .contact__form--submit::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.contact__form--submit::before {
+  background-color: #2b19ae;
+}
+.contact__form--submit:hover::before {
+  opacity: 1;
+}
+.contact__form--submit::after {
+  background-color: var(--tertiary-color);
+}
+.contact__form--submit:disabled::after {
+  opacity: 1;
+}
 .contact__form--submit span.text {
+  z-index: 1;
   transition: transform 0.3s;
 }
 .contact__form--submit span.text.check {
   transform: translateX(calc(-2 * var(--xxlarge-spacing)));
 }
 .contact__form--submit span.spinner {
+  z-index: 1;
   width: var(--medium-spacing);
   height: var(--medium-spacing);
   border: 2px solid white;
@@ -141,12 +166,12 @@
   align-self: center;
   position: absolute;
   transform-origin: center center;
-  transform: translateX(calc(2 * var(--xxlarge-spacing)));
-  transition: transform 0.3s;
-  animation: spin 0.7s linear 0.3s infinite paused;
+  opacity: 0;
+  transition: opacity 0.3s 0.15s;
+  animation: spin 0.7s linear infinite paused;
 }
 .contact__form--submit span.spinner.spin {
-  transform: translateX(0);
+  opacity: 1;
   animation-play-state: running;
 }
 @keyframes spin {
@@ -158,6 +183,7 @@
   }
 }
 .contact__form--submit span.material-symbols-rounded {
+  z-index: 0;
   align-self: center;
   position: absolute;
   transform: translateX(calc(2 * var(--xxlarge-spacing)));
