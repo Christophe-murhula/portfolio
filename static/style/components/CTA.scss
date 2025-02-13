@@ -40,10 +40,14 @@ a.CTA {
     // Transition
     transform-origin: top;
     transform: scaleY(0);
-    transition: transform 0.3s;
+    transition: transform 0.3s, opacity 0.2s;
     border-radius: 3px;
   }
   &:hover::before {
     transform: scaleY(1);
+  }
+  // active effect
+  &:active::before {
+    opacity: 0.6;
   }
 }

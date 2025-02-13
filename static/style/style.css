@@ -943,11 +943,14 @@ a.CTA::before {
   background: var(--primary-color);
   transform-origin: top;
   transform: scaleY(0);
-  transition: transform 0.3s;
+  transition: transform 0.3s, opacity 0.2s;
   border-radius: 3px;
 }
 a.CTA:hover::before {
   transform: scaleY(1);
+}
+a.CTA:active::before {
+  opacity: 0.6;
 }
 
 :root {
