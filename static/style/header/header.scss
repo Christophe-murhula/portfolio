@@ -76,6 +76,34 @@ header {
     & li {
       font-weight: 500;
       cursor: pointer;
+
+      // hover & visited styles
+      & a {
+        position: relative;
+        display: inline-block;
+        overflow: hidden;
+        transition: transform 0.2s ease-in;
+        --content: ""; // for the ::after pseudo-element, gonna be modified using JS
+        &::after {
+          content: var(--content);
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background-color: var(--white-color);
+          color: var(--primary-color);
+          z-index: 2;
+          opacity: 0;
+          transition: opacity 0.3s ease;
+        }
+        &:hover {
+          transform: translateY(calc(-1 * var(--small-spacing) / 4));
+        }
+        &:hover::after {
+          opacity: 1;
+        }
+      }
     }
   }
 

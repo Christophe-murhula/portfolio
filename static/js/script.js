@@ -74,6 +74,8 @@ const header = document.querySelector('header');
 {
     const menuItems = document.querySelectorAll('nav.menu a');
     menuItems.forEach((menuItem) => {
+        // add pseudo-class content value
+        menuItem.style.setProperty("--content", `'${menuItem.textContent}'`);
         menuItem.addEventListener("click", function (event) {
             // event.preventDefault();
             let nav = document.querySelector('nav.menu');
