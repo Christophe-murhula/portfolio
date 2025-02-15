@@ -28,8 +28,6 @@ header {
   top: 0;
   left: 0;
   width: 100%;
-  height: -moz-fit-content;
-  height: fit-content;
   z-index: 100;
   padding: var(--medium-spacing) var(--large-spacing);
   background-color: var(--white-color);
@@ -42,6 +40,7 @@ header {
 header .menu {
   transform-origin: top;
   transform: scaleY(0);
+  transition: transform 0.3s ease;
   height: 0;
   overflow: hidden;
 }
@@ -70,7 +69,17 @@ header::after {
   z-index: -1;
   transform-origin: left;
   transform: scaleX(0);
-  transition: transform 0.3s ease 0.1s;
+  transition: transform 0.3s ease 0.7s;
+}
+header.expanded .btn-and-social__btn span.bar-2 {
+  transform-origin: left;
+  transform: scale(0);
+}
+header.expanded .btn-and-social__btn span.bar-1 {
+  transform: rotate(45deg) translateY(0.5rem);
+}
+header.expanded .btn-and-social__btn span.bar-3 {
+  transform: rotate(-45deg) translateY(-0.5rem);
 }
 header.expanded::after {
   transform: scaleX(1);
@@ -143,6 +152,7 @@ header .btn-and-social__btn {
 header .btn-and-social__btn span {
   font-size: var(--xlarge-spacing);
   color: var(--secondary-color);
+  transition: all 0.3s ease 0.15s;
 }
 header .btn-and-social__btn span.bar-2 {
   font-size: 2.8rem;
