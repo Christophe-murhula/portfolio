@@ -453,8 +453,9 @@ header .btn-and-social__btn span.bar-2 {
   cursor: pointer;
   margin-bottom: 0.8rem;
 }
-.skills__titles h3:not(.active) div.skills__div {
-  display: none;
+.skills__titles h3:not(.active) div.skills__div span {
+  transform-origin: center center;
+  transform: scaleX(1.5);
 }
 .skills__titles h3:nth-child(1)::before {
   content: "\e86f";
@@ -508,7 +509,7 @@ header .btn-and-social__btn span.bar-2 {
 .skills__desc p {
   padding: var(--medium-spacing);
   opacity: 1;
-  transition: opacity 0.4s;
+  transition: opacity 0.5s ease-out;
 }
 @media (min-width: 900px) {
   .skills__desc p {
@@ -536,20 +537,19 @@ header .btn-and-social__btn span.bar-2 {
   background-color: var(--background-color);
   height: 100%;
   width: 47%;
+  transition: transform 1s;
 }
 .skills__div span:first-child {
   display: inline-block;
   background-color: var(--background-color);
   height: 100%;
   width: 47%;
-  transform-origin: right;
-  transform: scaleX(1.1);
+  transform: scaleX(1.05);
   border-top-right-radius: 5px;
   border-bottom-right-radius: 5px;
 }
 .skills__div span:last-child {
-  transform-origin: left;
-  transform: scaleX(1.1);
+  transform: scaleX(1.05);
   border-top-left-radius: 5px;
   border-bottom-left-radius: 5px;
 }

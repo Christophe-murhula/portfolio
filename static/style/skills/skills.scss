@@ -41,7 +41,10 @@ $diviser-height: 0.8rem;
       // hide the diviser for non active titles
       &:not(.active) {
         & div.skills__div {
-          display: none;
+          span {
+            transform-origin: center center;
+            transform: scaleX(1.5);
+          }
         }
       }
     }
@@ -75,7 +78,7 @@ $diviser-height: 0.8rem;
     & p {
       padding: var(--medium-spacing);
       opacity: 1;
-      transition: opacity 0.4s;
+      transition: opacity 0.5s ease-out;
       @include breakpoint(lg) {
         padding: var(--large-spacing);
       }
@@ -109,6 +112,7 @@ $diviser-height: 0.8rem;
       background-color: var(--background-color);
       height: 100%;
       width: 47%;
+      transition: transform 1s;
 
       &:first-child {
         display: inline-block;
@@ -116,16 +120,16 @@ $diviser-height: 0.8rem;
         height: 100%;
         width: 47%;
         // to hide the border on the left
-        transform-origin: right;
-        transform: scaleX(1.1);
+        // transform-origin: right;
+        transform: scaleX(1.05);
         // border radius on right
         border-top-right-radius: $border-radius;
         border-bottom-right-radius: $border-radius;
       }
       &:last-child {
         // to hide the border on the right
-        transform-origin: left;
-        transform: scaleX(1.1);
+        // transform-origin: left;
+        transform: scaleX(1.05);
         // border radius on left
         border-top-left-radius: $border-radius;
         border-bottom-left-radius: $border-radius;
