@@ -60,8 +60,10 @@ $diviser-height: 0.8rem;
   }
 
   &__desc {
+    position: relative;
     background-color: var(--white-color);
     border-radius: $border-radius;
+    overflow: hidden;
     @include breakpoint(md) {
       width: 80%;
       align-self: center;
@@ -72,12 +74,16 @@ $diviser-height: 0.8rem;
 
     & p {
       padding: var(--medium-spacing);
+      opacity: 1;
+      transition: opacity 0.4s;
       @include breakpoint(lg) {
         padding: var(--large-spacing);
       }
 
       &:not(.active) {
-        display: none;
+        position: absolute;
+        top: 0;
+        opacity: 0;
       }
     }
   }

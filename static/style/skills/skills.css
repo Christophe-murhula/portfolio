@@ -94,8 +94,10 @@
   bottom: -0.05rem;
 }
 .skills__desc {
+  position: relative;
   background-color: var(--white-color);
   border-radius: 5px;
+  overflow: hidden;
 }
 @media (min-width: 530px) {
   .skills__desc {
@@ -110,6 +112,8 @@
 }
 .skills__desc p {
   padding: var(--medium-spacing);
+  opacity: 1;
+  transition: opacity 0.4s;
 }
 @media (min-width: 900px) {
   .skills__desc p {
@@ -117,7 +121,9 @@
   }
 }
 .skills__desc p:not(.active) {
-  display: none;
+  position: absolute;
+  top: 0;
+  opacity: 0;
 }
 .skills__div {
   position: absolute;
