@@ -141,6 +141,10 @@ header {
       gap: var(--small-spacing);
       height: min-content;
       align-items: center;
+      background-color: transparent !important;
+      outline: none;
+      box-shadow: none;
+      -webkit-tap-highlight-color: transparent;
       @include breakpoint(lg) {
         display: none;
       }
@@ -153,6 +157,14 @@ header {
         &.bar-2 {
           font-size: 2.8rem;
         }
+      }
+
+      // remove style when active/focused
+      &:active,
+      &:focus {
+        background-color: transparent !important;
+        outline: none;
+        box-shadow: none;
       }
     }
   }

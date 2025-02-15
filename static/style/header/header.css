@@ -143,6 +143,10 @@ header .btn-and-social__btn {
   height: -moz-min-content;
   height: min-content;
   align-items: center;
+  background-color: transparent !important;
+  outline: none;
+  box-shadow: none;
+  -webkit-tap-highlight-color: transparent;
 }
 @media (min-width: 900px) {
   header .btn-and-social__btn {
@@ -156,4 +160,9 @@ header .btn-and-social__btn span {
 }
 header .btn-and-social__btn span.bar-2 {
   font-size: 2.8rem;
+}
+header .btn-and-social__btn:active, header .btn-and-social__btn:focus {
+  background-color: transparent !important;
+  outline: none;
+  box-shadow: none;
 }/*# sourceMappingURL=header.css.map */
