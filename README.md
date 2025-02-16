@@ -36,4 +36,6 @@ Bienvenue sur mon portfolio ! Vous trouverez ici une collection de mes travaux, 
 
 Pour toute demande, veuillez [me contacter par email](mailto:christophemurphy6@gmail.com).
 
-Christophe M.
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
