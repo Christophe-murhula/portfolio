@@ -81,6 +81,7 @@
         padding: 0 var(--small-spacing);
         margin-bottom: var(--xsmall-spacing);
         @include breakpoint(md) {
+          font-size: var(--h3-font-size);
           padding: 0 var(--medium-spacing);
         }
         @include breakpoint(lg) {
