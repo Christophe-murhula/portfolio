@@ -1,0 +1,81 @@
+// import variables.scss
+@import "../variables.scss";
+// import mixins.scss
+@import "../mixins.scss";
+
+.blog {
+  position: relative;
+  padding-bottom: 0 !important;
+  @include breakpoint(md) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  a {
+    color: var(--primary-color);
+  }
+
+  &__content {
+    margin-bottom: var(--medium-spacing);
+    line-height: 150%;
+    @include breakpoint(md) {
+      width: 60%;
+    }
+    @include breakpoint(lg) {
+      width: 50%;
+    }
+  }
+
+  &__posts {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    overflow-y: auto;
+    @include breakpoint(md) {
+      width: 80%;
+      align-self: center;
+    }
+    @include breakpoint(lg) {
+      width: 70%;
+    }
+
+    .blog__post {
+      position: relative;
+      display: flex;
+      width: 70%;
+      min-width: 70%;
+      height: 7rem;
+      margin-right: var(--medium-spacing);
+      padding: var(--medium-spacing);
+      background-color: var(--white-color);
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+
+      &:hover {
+        transform: translateY(-5px);
+      }
+      @include breakpoint(md) {
+        width: 40%;
+        min-width: 40%;
+      }
+
+      &--title {
+        width: 50%;
+        padding: 0 var(--xsmall-spacing);
+      }
+
+      &--image img {
+        position: absolute;
+        right: 0;
+        top: 0;
+        border-radius: 0 8px 8px 0;
+        height: 100%;
+        aspect-ratio: 1 / 1;
+        max-width: 50%;
+        background-size: cover;
+        background-position: center;
+      }
+    }
+  }
+}
