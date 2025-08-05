@@ -5,10 +5,11 @@
 
 .works {
   &__container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto;
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
     gap: var(--large-spacing) var(--small-spacing);
+    padding-bottom: var(--xlarge-spacing);
     @include breakpoint(md) {
       gap: var(--large-spacing) var(--medium-spacing);
     }
@@ -17,7 +18,14 @@
         var(--large-spacing);
     }
 
+    & > h3 {
+      writing-mode: vertical-lr; 
+    }
+
     &__work {
+      min-width: 60%;
+      max-width: 60%;
+      height: min-content;
       position: relative;
       display: flex;
       flex-direction: column;
@@ -27,20 +35,32 @@
       font-size: calc(var(--small-font-size) - 0.05rem);
       gap: var(--small-spacing);
       box-shadow: 0 18px 40px -12px rgba(54, 31, 219, 0.2);
+      @include breakpoint(md) {
+        min-width: 40%;
+        max-width: 40%;
+      }
       @include breakpoint(lg) {
         padding: var(--medium-spacing);
       }
 
       &--img {
         width: 100%;
+        aspect-ratio: 16/9;
         border-radius: var(--xsmall-spacing) var(--xsmall-spacing) 0 0;
         object-fit: cover;
       }
 
+      & p {
+        margin-right: var(--medium-spacing);
+        @include breakpoint(md) {
+          margin-right: 0;
+        }
+      }
+
       &--plus-button {
         position: absolute;
-        bottom: var(--small-spacing);
-        right: var(--small-spacing);
+        bottom: var(--xsmall-spacing);
+        right: var(--xsmall-spacing);
         @include breakpoint(lg) {
           bottom: var(--medium-spacing);
           right: var(--medium-spacing);
@@ -50,14 +70,18 @@
       &--link {
         list-style-type: none;
         height: 100%;
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-end;
+        display: none;
       }
 
       &.expanded {
         grid-column: span 2;
         width: 90%;
+
+        & ul {
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-end;
+        }
 
         & button.plusBtn {
           transform: rotate(180deg);

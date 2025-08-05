@@ -15,7 +15,7 @@
   --xlarge-spacing: 3rem;
   --xxlarge-spacing: 4rem;
   --p-font-size: 1rem;
-  --h1-font-size: 2.2rem;
+  --h1-font-size: 1.5rem;
   --h2-font-size: 1.5rem;
   --h3-font-size: 1rem;
   --button-font-size: 1.25rem;
@@ -24,10 +24,11 @@
 }
 
 .works__container {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: auto;
+  display: flex;
+  overflow-x: scroll;
+  scrollbar-width: none;
   gap: var(--large-spacing) var(--small-spacing);
+  padding-bottom: var(--xlarge-spacing);
 }
 @media (min-width: 530px) {
   .works__container {
@@ -39,7 +40,14 @@
     gap: calc(var(--large-spacing) + var(--small-spacing)) var(--large-spacing);
   }
 }
+.works__container > h3 {
+  writing-mode: vertical-lr;
+}
 .works__container__work {
+  min-width: 60%;
+  max-width: 60%;
+  height: -moz-min-content;
+  height: min-content;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -50,6 +58,12 @@
   gap: var(--small-spacing);
   box-shadow: 0 18px 40px -12px rgba(54, 31, 219, 0.2);
 }
+@media (min-width: 530px) {
+  .works__container__work {
+    min-width: 40%;
+    max-width: 40%;
+  }
+}
 @media (min-width: 900px) {
   .works__container__work {
     padding: var(--medium-spacing);
@@ -57,14 +71,23 @@
 }
 .works__container__work--img {
   width: 100%;
+  aspect-ratio: 16/9;
   border-radius: var(--xsmall-spacing) var(--xsmall-spacing) 0 0;
   -o-object-fit: cover;
      object-fit: cover;
 }
+.works__container__work p {
+  margin-right: var(--medium-spacing);
+}
+@media (min-width: 530px) {
+  .works__container__work p {
+    margin-right: 0;
+  }
+}
 .works__container__work--plus-button {
   position: absolute;
-  bottom: var(--small-spacing);
-  right: var(--small-spacing);
+  bottom: var(--xsmall-spacing);
+  right: var(--xsmall-spacing);
 }
 @media (min-width: 900px) {
   .works__container__work--plus-button {
@@ -75,13 +98,16 @@
 .works__container__work--link {
   list-style-type: none;
   height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
+  display: none;
 }
 .works__container__work.expanded {
   grid-column: span 2;
   width: 90%;
+}
+.works__container__work.expanded ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
 }
 .works__container__work.expanded button.plusBtn {
   transform: rotate(180deg);
